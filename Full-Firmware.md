@@ -1,22 +1,16 @@
 ![banner](https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/refs/heads/main/images/firmware.png)
 
-<div align="center">
-
-## Official Full Firmware – Realme Note 50 (RMX3834/EEA)
-</div>
+<h2 align="center"><b>Official Full Firmware – Realme Note 50 (RMX3834/EEA)</b></h2>
 
 🌐 **Links & Support:**
- - [Telegram Community](https://t.me/RealmeNote50Brazil) 🇧🇷
- - [4PDA Discussion Thread](https://4pda.to/forum/index.php?act=findpost&pid=128164099) 🇷🇺
- - [Advanced Guide](https://github.com/VegaBobo/misc-android-tools/blob/main/note50-guia/Guia.md) 🇧🇷
+- [Telegram Community](https://t.me/RealmeNote50Brazil) (Brazil)
+- [4PDA Discussion Thread](https://4pda.to/forum/index.php?act=findpost&pid=128164099) (Russia)
+- [Advanced Guide](https://github.com/VegaBobo/misc-android-tools/blob/main/note50-guia/Guia.md) (Portuguese)
 
 ♥️ **Acknowledgements:**
 - Dimitri, [João](https://github.com/sudo-joaopuser), [Leandro](https://github.com/NoisPv) and NTeditor.
 
-<div align="center">
-
-## **Table of Contents**
-</div>
+<h2 align="center"><b>Table of Contents</b></h2>
 
 <table align="center">
     <thead>
@@ -41,10 +35,7 @@
 > `Export` = Global version (RMX3834)
 > <br>`GDPR` = European version (RMX3834EEA)
 
-<div align="center">
-
-## **Firmware**
-</div>
+<h2 align="center"><b>Firmware</b></h2>
 
 <table align="center">
     <thead>
@@ -61,6 +52,12 @@
         </tr>
     </thead>
     <tbody>
+        <tr align="center">
+            <td>C.78</td>
+            <td nowrap>26 My 2025</td>
+            <td nowrap>24 GB</td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834export_14_C.78_20250526230617.zip">Download</a></td>
+        </tr>
         <tr align="center">
             <td>C.73</td>
             <td nowrap>17 Feb 2025</td>
@@ -87,6 +84,12 @@
             <th>Date</th>
             <th>Size</th>
             <th>Download</th>
+        </tr>
+        <tr align="center">
+            <td>C.78</td>
+            <td nowrap>26 May 2025</td>
+            <td nowrap>10 GB</td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834GDPR_14_C.78_20250526230754.zip">Download</a></td>
         </tr>
         <tr align="center">
             <td>C.73</td>
