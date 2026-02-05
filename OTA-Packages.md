@@ -1,21 +1,17 @@
-<div align="center">
+![banner](https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/refs/heads/main/images/Over-the-Air.png)
 
-## Official OTA Updates – Realme Note 50 (RMX3834/EEA)
-</div>
+<h2 align="center"><b>Official OTA Packages – Realme Note 50 (RMX3834/EEA)</b></h2>
 
 🌐 **Links & Support:**
-- [Telegram Community](https://t.me/RealmeNote50Brazil) 🇧🇷
-- [4PDA Discussion Thread](https://4pda.to/forum/index.php?act=findpost&pid=128164099) 🇷🇺
-- [Advanced Guide](https://github.com/VegaBobo/misc-android-tools/blob/main/note50-guia/Guia.md) 🇧🇷
+- [Telegram Community](https://t.me/RealmeNote50Brazil) (Brazil)
+- [4PDA Discussion Thread](https://4pda.to/forum/index.php?act=findpost&pid=128164099) (Russia)
+- [Advanced Guide](https://github.com/VegaBobo/misc-android-tools/blob/main/note50-guia/Guia.md) (Portuguese)
 
 ♥️ **Acknowledgements:**
 - [Realme OTA](https://github.com/R0rt1z2/realme-ota) — tool used.
 - [BBK Method](https://4pda.to/forum/index.php?showtopic=1032195&st=80#entry134471839) — bypass method for BBK server restrictions.
 
-<div align="center">
-
-## **Table of Contents**
-</div>
+<h2 align="center"><b>Table of Contents</b></h2>
 
 <table align="center">
     <thead>
@@ -49,10 +45,8 @@
 > `Export` = Global version (RMX3834)
 > <br>`GDPR` = European version (RMX3834EEA)
 
-<div align="center">
+<h2 align="center"><b>OTA Packages</b></h2>
 
-## **OTA Updates**
-</div>
 <table align="center">
     <thead>
         <tr align="center">
@@ -368,7 +362,7 @@
     </tbody>
 </table>
 
-## **Manual system update using an OTA file** <a name="manual-ota"></a>
+<h2 id="manual-ota" align="center"><b>Manual system update using an OTA file</b></h2>
 
 1. Turn off the internet (Wi-Fi and mobile data).
 
