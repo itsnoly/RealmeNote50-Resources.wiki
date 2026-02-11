@@ -50,7 +50,7 @@
    <table>
       <thead>
          <tr align="center">
-            <th colspan="4" name="export--android-14">
+            <th colspan="5" name="export--android-14">
                Android 14
             </th>
          </tr>
@@ -92,7 +92,7 @@
             <td><a href="https://rms01.realme.net/sw/RMX3834export_14_C.13_20240805172952.zip">Download</a></td>
          </tr>
          <tr align="center">
-            <th colspan="4" name="gdpr--android-14">&nbsp;</th>
+            <th colspan="5" name="gdpr--android-14">&nbsp;</th>
          </tr>
          <tr align="center">
             <th>GDPR</th>
@@ -121,7 +121,7 @@
    <table>
       <thead>
          <tr align="center">
-            <th colspan="4" name="export--android-13">
+            <th colspan="5" name="export--android-13">
                Android 13
             </th>
          </tr>
@@ -261,7 +261,7 @@
             <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.11_2024011216504800.zip">Download</a></td>
          </tr>
          <tr align="center">
-            <th colspan="4" name="gdpr--android-13">&nbsp;</th>
+            <th colspan="5" name="gdpr--android-13">&nbsp;</th>
          </tr>
          <tr align="center">
             <th>GDPR</th>
