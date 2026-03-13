@@ -75,6 +75,13 @@
       </thead>
       <tbody>
          <tr align="center">
+            <td>F.99</td>
+            <td nowrap>06 Feb 2026</td>
+            <td nowrap>01 Jan 2026</td>
+            <td nowrap>5 GB</td>
+            <td><a href="https://gauss-opexcostmanual-sg.allawnofs.com/remove-0124ee3d11014eda400630c1580e3421/ota/26/02/06/60af40a8-7177-46bb-aa77-3788d8456f25.zip">Download</a></td>
+         </tr>
+         <tr align="center">
             <td>F.98</td>
             <td nowrap>20 Jan 2026</td>
             <td nowrap>01 Jan 2026</td>
