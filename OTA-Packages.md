@@ -266,8 +266,8 @@
          </tr>
          <tr align="center">
             <td>C.67</td>
-            <td nowrap>13 Nov 2024</td>
-            <td nowrap>05 Nov 2024</td>
+            <td nowrap>25 Dec 2024</td>
+            <td nowrap>05 Dec 2024</td>
             <td nowrap>4 GB</td>
             <td><a href="https://drive.google.com/uc?export=download&id=1o4fni350Odot_Vj7Lp_Ixia1Phd2Pc4K">Download</a></td>
          </tr>
