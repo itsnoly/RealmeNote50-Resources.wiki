@@ -14,6 +14,7 @@
 ♥️ **Acknowledgements:**
 - [Realme OTA](https://github.com/R0rt1z2/realme-ota) — tool used.
 - [BBK Method](https://4pda.to/forum/index.php?showtopic=1032195&st=80#entry134471839) — bypass method for BBK server restrictions.
+- NTeditor — OTA URLs.
 
 <div align="center">
 
@@ -75,6 +76,12 @@
       </thead>
       <tbody>
          <tr align="center">
+            <td>H.01</td>
+            <td nowrap>12 Mar 2026</td>
+            <td nowrap>01 Mar 2026</td>
+            <td nowrap>5 GB</td>
+            <td><a href="https://gauss-opexcostmanual-sg.allawnofs.com/remove-3ee6913391dbaa8b7f5f329c73e953d8/ota/26/03/12/e6dd3a85-b068-4942-9316-465eff55d23c.zip">Download</a></td>
+         <tr align="center">
             <td>F.99</td>
             <td nowrap>05 Feb 2026</td>
             <td nowrap>01 Jan 2026</td>
@@ -132,6 +139,13 @@
             <th>Security</th>
             <th>Size</th>
             <th>Download</th>
+         </tr>
+         <tr align="center">
+            <td>H.01</td>
+            <td nowrap>12 Mar 2026</td>
+            <td nowrap>01 Mar 2026</td>
+            <td nowrap>4 GB</td>
+            <td><a href="https://gauss-opexcostmanual-sg.allawnofs.com/remove-93419df9ba41ca0ac14f20e4241ae559/ota/26/03/12/82f5f1e8-a471-408f-a0c7-9a581c6cafb3.zip">Download</a></td>
          </tr>
          <tr align="center">
             <td>F.99</td>
@@ -437,14 +451,11 @@
 <h2 align="center" id="manual-update"><b>Manual system update using an OTA file</b></h2>
 
 1. Turn off the internet (Wi-Fi and mobile data).
-2. Open the Software Update screen. It will show "No Internet" (this is normal).
-3. Tap the gear icon at the top and select "Select installation package".
+2. Clear the data of the "Software Update" app.
+3. Open the Software Update screen. It will show "No Internet" (this is normal).
+4. Tap the gear icon at the top and select "Select installation package".
 
-<div align="center">
-
-https://github.com/user-attachments/assets/0ebf5035-702a-4200-9dc5-ad7cd00fa6a1
-
-</div>
+• Method via [VegaBobo](https://github.com/VegaBobo/misc-android-tools/blob/main/note50-guia/Guia.md#atualizar-para-o-android-14-manualmente)
 
 > [!NOTE]
 > The update may fail if your device is rooted or using TWRP (in this case, you should flash the stock `boot.img` and `recovery.img`), if you try to install a lower version, or if storage space is insufficient.
