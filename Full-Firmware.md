@@ -1,8 +1,8 @@
 <div align="center">
 
-   ![header](https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/refs/heads/main/images/firmware.png)
+![header](https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/refs/heads/main/images/firmware.png)
 
-   <h2><b>Official Full Firmware – Realme Note 50 (RMX3834/EEA)</b></h2>
+<h2><b>Official Full Firmware – Realme Note 50 (RMX3834/EEA)</b></h2>
 
 </div>
 
@@ -27,6 +27,10 @@
       </thead>
       <tbody>
          <tr align="center">
+            <td><a href="#export--android-15">Android 15</a></td>
+            <td><a href="#"></a></td>
+         </tr>
+         <tr align="center">
             <td><a href="#export--android-14">Android 14</a></td>
             <td><a href="#gdpr--android-14">Android 14</a></td>
          </tr>
@@ -47,6 +51,32 @@
 
    <h2><b>Firmware</b></h2>
 
+   <table>
+      <thead>
+         <tr align="center">
+            <th colspan="5" name="export--android-15">
+               Android 15
+            </th>
+         </tr>
+         <tr align="center">
+            <th>Export</th>
+            <th>Date</th>
+            <th>Security</th>
+            <th>Size</th>
+            <th>Download</th>
+         </tr>
+      </thead>
+      <tbody>
+         <tr align="center">
+            <td>H.01</td>
+            <td nowrap>15 Mar 2026</td>
+            <td nowrap>01 Mar 2026</td>
+            <td nowrap>7 GB</td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834export_15_H.01_2026031212172400.zip">Download</a></td>
+         </tr>
+      </tbody>
+   </table>
+   <br>
    <table>
       <thead>
          <tr align="center">
