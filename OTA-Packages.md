@@ -76,11 +76,19 @@
       </thead>
       <tbody>
          <tr align="center">
+            <td>H.05</td>
+            <td nowrap>04 May 2026</td>
+            <td nowrap>01 May 2026</td>
+            <td nowrap>5 GB</td>
+            <td><a href="https://gauss-opexcostmanual-sg.allawnofs.com/remove-843b71957f6b4675e5b6d1f19409adf4/ota/26/05/06/932e558c-585f-410e-80a5-3c48895e738b.zip">Download</a></td>
+         </tr>
+         <tr align="center">
             <td>H.01</td>
             <td nowrap>12 Mar 2026</td>
             <td nowrap>01 Mar 2026</td>
             <td nowrap>5 GB</td>
             <td><a href="https://gauss-opexcostmanual-sg.allawnofs.com/remove-3ee6913391dbaa8b7f5f329c73e953d8/ota/26/03/12/e6dd3a85-b068-4942-9316-465eff55d23c.zip">Download</a></td>
+         </tr>
          <tr align="center">
             <td>F.99</td>
             <td nowrap>05 Feb 2026</td>
@@ -139,6 +147,13 @@
             <th>Security</th>
             <th>Size</th>
             <th>Download</th>
+         </tr>
+         <tr align="center">
+            <td>H.05</td>
+            <td nowrap>04 May 2026</td>
+            <td nowrap>01 May 2026</td>
+            <td nowrap>4 GB</td>
+            <td><a href="https://gauss-opexcostmanual-sg.allawnofs.com/remove-d6a038a8d8f1a6f0cd119046c7cf5361/ota/26/05/06/2b71c059-0feb-440e-b1fa-86fff872fb5b.zip">Download</a></td>
          </tr>
          <tr align="center">
             <td>H.01</td>
