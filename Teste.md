@@ -55,46 +55,46 @@
 > `Export` = Global version (RMX3834)
 > <br>`GDPR` = European version (RMX3834EEA)
 
-<div align="center">
+<div>
 
-   <h2><b>OTA Packages</b></h2>
+   <h2 align="center"><b>OTA Packages</b></h2>
 
    <table>
       <thead>
          <tr>
             <th colspan="7" name="export--android-15">
-               <img src="https://cdn.simpleicons.org/android/3DDC84" width="16" height="16" style="vertical-align:middle;" />
-               Android 15
+               <img src="https://cdn.simpleicons.org/android/3DDC84" width="25" align="center" />
+               <span>&nbsp;Android 15</span>
             </th>
          </tr>
-         <tr align="center">
+         <tr>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/tag.svg" width="14" height="14" style="vertical-align:middle;" />
-               Export
-            </th>
-            <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/calendar-days.svg" width="14" height="14" style="vertical-align:middle;" />
-               Date
-            </th>
-            <th>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/lock-closed.svg" width="14" height="14" style="vertical-align:middle;" />
-               Security
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/tag.svg" width="14" align="center" />
+               <span>Export</span>
             </th>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/circle-stack.svg" width="14" height="14" style="vertical-align:middle;" />
-               Size
-            </th>
-            <th>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/arrow-down-tray.svg" width="14" height="14" style="vertical-align:middle;" />
-               OTA
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/calendar-days.svg" width="14" align="center" />
+               <span>Date</span>
             </th>
             <th nowrap>
-               <img src="https://cdn.simpleicons.org/googledrive/4285F4" width="14" height="14" style="vertical-align:middle;" />
-               Drive
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/lock-closed.svg" width="14" align="center" />
+               <span>Security</span>
             </th>
             <th nowrap>
-               <img src="https://cdn.simpleicons.org/mega/D9272E" width="14" height="14" style="vertical-align:middle;" />
-               Mega
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/circle-stack.svg" width="14" align="center" />
+               <span>Size</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/arrow-down-tray.svg" width="14" align="center" />
+               <span>Link</span>
+            </th>
+            <th nowrap>
+               <img src="https://cdn.simpleicons.org/googledrive/4285F4" width="14" align="center" />
+               <span>Drive</span>
+            </th>
+            <th nowrap>
+               <img src="https://cdn.simpleicons.org/mega/D9272E" width="14" align="center" />
+               <span>Mega</span>
             </th>
          </tr>
       </thead>
@@ -163,36 +163,36 @@
             <td><a href="https://gauss-opexcostmanual-sg.allawnofs.com/remove-8020a824d83c20b862c921e0f9718588/ota/25/08/26/7c7b2689-b2bd-40d0-858a-99d18e0bd9f4.zip">Download</a></td>
          </tr>
          <tr align="center">
-            <th colspan="7" id="gdpr--android-15">Android 15</th>
+            <th colspan="7" name="gdpr--android-15">&nbsp;</th>
          </tr>
-         <tr align="center">
+         <tr>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/tag.svg" width="14" height="14" />
-               GDPR
-            </th>
-            <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/calendar-days.svg" width="14" height="14" />
-               Date
-            </th>
-            <th>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/lock-closed.svg" width="14" height="14" />
-               Security
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/tag.svg" width="14" align="center" />
+               <span>Export</span>
             </th>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/circle-stack.svg" width="14" height="14" />
-               Size
-            </th>
-            <th>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/arrow-down-tray.svg" width="14" height="14" />
-               OTA
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/calendar-days.svg" width="14" align="center" />
+               <span>Date</span>
             </th>
             <th nowrap>
-               <img src="https://cdn.simpleicons.org/googledrive/4285F4" width="14" height="14" />
-               Drive
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/lock-closed.svg" width="14" align="center" />
+               <span>Security</span>
             </th>
             <th nowrap>
-               <img src="https://cdn.simpleicons.org/mega/D9272E" width="14" height="14" />
-               Mega
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/circle-stack.svg" width="14" align="center" />
+               <span>Size</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/arrow-down-tray.svg" width="14" align="center" />
+               <span>Link</span>
+            </th>
+            <th nowrap>
+               <img src="https://cdn.simpleicons.org/googledrive/4285F4" width="14" align="center" />
+               <span>Drive</span>
+            </th>
+            <th nowrap>
+               <img src="https://cdn.simpleicons.org/mega/D9272E" width="14" align="center" />
+               <span>Mega</span>
             </th>
          </tr>
          <tr align="center">
@@ -273,30 +273,30 @@
       <thead>
          <tr>
             <th colspan="5" name="export--android-14">
-               <img src="https://cdn.simpleicons.org/android/3DDC84" width="16" height="16" style="vertical-align:middle;" />
-               Android 14
+               <img src="https://cdn.simpleicons.org/android/3DDC84" width="25" align="center" />
+               <span>&nbsp;Android 14</span>
             </th>
          </tr>
-         <tr align="center">
+         <tr>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/tag.svg" width="14" height="14" style="vertical-align:middle;" />
-               Export
-            </th>
-            <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/calendar-days.svg" width="14" height="14" style="vertical-align:middle;" />
-               Date
-            </th>
-            <th>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/lock-closed.svg" width="14" height="14" style="vertical-align:middle;" />
-               Security
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/tag.svg" width="14" align="center" />
+               <span>Export</span>
             </th>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/circle-stack.svg" width="14" height="14" style="vertical-align:middle;" />
-               Size
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/calendar-days.svg" width="14" align="center" />
+               <span>Date</span>
             </th>
-            <th>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/arrow-down-tray.svg" width="14" height="14" style="vertical-align:middle;" />
-               OTA
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/lock-closed.svg" width="14" align="center" />
+               <span>Security</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/circle-stack.svg" width="14" align="center" />
+               <span>Size</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/arrow-down-tray.svg" width="14" align="center" />
+               <span>Link</span>
             </th>
          </tr>
       </thead>
@@ -388,12 +388,27 @@
          <tr align="center">
             <th colspan="5" name="gdpr--android-14">&nbsp;</th>
          </tr>
-         <tr align="center">
-            <th>GDPR</th>
-            <th>Date</th>
-            <th>Security</th>
-            <th>Size</th>
-            <th>Download</th>
+         <tr>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/tag.svg" width="14" align="center" />
+               <span>Export</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/calendar-days.svg" width="14" align="center" />
+               <span>Date</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/lock-closed.svg" width="14" align="center" />
+               <span>Security</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/circle-stack.svg" width="14" align="center" />
+               <span>Size</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/arrow-down-tray.svg" width="14" align="center" />
+               <span>Link</span>
+            </th>
          </tr>
          <tr align="center">
             <td>C.96</td>
@@ -458,15 +473,31 @@
       <thead>
          <tr>
             <th colspan="5" name="export--android-13">
-               Android 13
+               <img src="https://cdn.simpleicons.org/android/3DDC84" width="25" align="center" />
+               <span>&nbsp;Android 13</span>
             </th>
          </tr>
-         <tr align="center">
-            <th>Export</th>
-            <th>Date</th>
-            <th>Security</th>
-            <th>Size</th>
-            <th>Download</th>
+         </tr>
+         <th nowrap>
+            <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/tag.svg" width="14" height="14" style="vertical-align:middle;" />
+            Export
+         </th>
+         <th nowrap>
+            <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/calendar-days.svg" width="14" height="14" style="vertical-align:middle;" />
+            Date
+         </th>
+         <th>
+            <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/lock-closed.svg" width="14" height="14" style="vertical-align:middle;" />
+            Security
+         </th>
+         <th nowrap>
+            <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/circle-stack.svg" width="14" height="14" style="vertical-align:middle;" />
+            Size
+         </th>
+         <th>
+            <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/arrow-down-tray.svg" width="14" height="14" style="vertical-align:middle;" />
+            OTA
+         </th>
          </tr>
       </thead>
       <tbody>
@@ -505,15 +536,31 @@
             <td nowrap>3 GB</td>
             <td><a href="https://gauss-opexcostmanual-sg.allawnofs.com/remove-71dd63e317f9af108117cf60bdcf6dd2/ota/25/01/14/242bfa9a-41d2-437d-ac72-9952bd217eb6.zip">Download</a></td>
          </tr>
-         <tr align="center">
+         <tr>
             <th colspan="5" name="gdpr--android-13">&nbsp;</th>
+            </th>
          </tr>
-         <tr align="center">
-            <th>GDPR</th>
-            <th>Date</th>
-            <th>Security</th>
-            <th>Size</th>
-            <th>Download</th>
+         </tr>
+         <th nowrap>
+            <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/tag.svg" width="14" height="14" style="vertical-align:middle;" />
+            Export
+         </th>
+         <th nowrap>
+            <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/calendar-days.svg" width="14" height="14" style="vertical-align:middle;" />
+            Date
+         </th>
+         <th>
+            <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/lock-closed.svg" width="14" height="14" style="vertical-align:middle;" />
+            Security
+         </th>
+         <th nowrap>
+            <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/circle-stack.svg" width="14" height="14" style="vertical-align:middle;" />
+            Size
+         </th>
+         <th>
+            <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/arrow-down-tray.svg" width="14" height="14" style="vertical-align:middle;" />
+            OTA
+         </th>
          </tr>
          <tr align="center">
             <td>A.84</td>
