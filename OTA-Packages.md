@@ -1,42 +1,50 @@
 <div align="center">
 
-![header](https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/refs/heads/main/images/Over-the-Air.png)
+   <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/refs/heads/main/images/Over-the-Air.png" />
 
-<h2><b>Official OTA Packages – Realme Note 50 (RMX3834/EEA)</b></h2>
+   <h2>Official OTA Packages - Realme Note 50 (RMX3834/EEA)</h2>
 
 </div>
 
-🌐 **Links & Support:**
+<img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/link.svg" width="23" align="center" /> Links
 - [Telegram Community](https://t.me/RealmeNote50Brazil) (Brazil)
 - [4PDA Discussion Thread](https://4pda.to/forum/index.php?act=findpost&pid=128164099) (Russia)
 - [Advanced Guide](https://github.com/VegaBobo/misc-android-tools/blob/main/note50-guia/Guia.md) (Portuguese)
 
-♥️ **Acknowledgements:**
-- [Realme OTA](https://github.com/R0rt1z2/realme-ota) — tool used.
-- [BBK Method](https://4pda.to/forum/index.php?showtopic=1032195&st=80#entry134471839) — bypass method for BBK server restrictions.
-- NTeditor — OTA URLs.
+<img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/book-open.svg" width="23" align="center" /> Credits
+- [Realme OTA](https://github.com/R0rt1z2/realme-ota) - tool used.
+- [BBK Method](https://4pda.to/forum/index.php?showtopic=1032195&st=80#entry134471839) - bypass method for BBK server restrictions.
+
+<img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/heart.svg" width="23" align="center" /> Thanks
+- NTeditor.
 
 <div align="center">
 
-   <h2><b>Table of Contents</b></h2>
+   <h2>Table of Contents</h2>
 
    <table>
       <thead>
          <tr>
-            <th>🌍 Export</th>
-            <th>🇪🇺 GDPR</th>
+            <th>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/globe-alt.svg" width="25" align="center" />
+               <span>Export</span>
+            </th>
+            <th>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/shield-check.svg" width="25" align="center" />
+               <span>GDPR</span>
+            </th>
          </tr>
       </thead>
       <tbody>
-         <tr align="center">
+         <tr>
             <td><a href="#export--android-15">Android 15</a></td>
             <td><a href="#gdpr--android-15">Android 15</a></td>
          </tr>
-         <tr align="center">
+         <tr>
             <td><a href="#export--android-14">Android 14</a></td>
             <td><a href="#gdpr--android-14">Android 14</a></td>
          </tr>
-         <tr align="center">
+         <tr>
             <td><a href="#export--android-13">Android 13</a></td>
             <td><a href="#gdpr--android-13">Android 13</a></td>
          </tr>
@@ -46,10 +54,9 @@
 </div>
 
 <div align="center">
-
-[ [Manual system update using an OTA file](#manual-update) ]
-
+   [ <a href="#manual-update">Manual system update using an OTA file</a> ]
 </div>
+<br>
 
 > [!NOTE]
 > `Export` = Global version (RMX3834)
@@ -57,21 +64,37 @@
 
 <div align="center">
 
-<h2><b>OTA Packages</b></h2>
+   <h2>OTA Packages</h2>
 
    <table>
       <thead>
          <tr>
             <th colspan="5" name="export--android-15">
-               Android 15
+               <img src="https://cdn.simpleicons.org/android" width="30" align="center" />
+               <span>Android 15</span>
             </th>
          </tr>
-         <tr align="center">
-            <th>Export</th>
-            <th>Date</th>
-            <th>Security</th>
-            <th>Size</th>
-            <th>Download</th>
+         <tr>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/globe-alt.svg" width="20" align="center" />
+               <span>Export</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/calendar-days.svg" width="20" align="center" />
+               <span>Date</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/lock-closed.svg" width="20" align="center" />
+               <span>Security</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/circle-stack.svg" width="20" align="center" />
+               <span>Size</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/folder-arrow-down.svg" width="20" align="center" />
+               <span>Link</span>
+            </th>
          </tr>
       </thead>
       <tbody>
@@ -141,19 +164,36 @@
          <tr align="center">
             <th colspan="5" name="gdpr--android-15">&nbsp;</th>
          </tr>
-         <tr align="center">
-            <th>GDPR</th>
-            <th>Date</th>
-            <th>Security</th>
-            <th>Size</th>
-            <th>Download</th>
+         <tr>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/shield-check.svg" width="20" align="center" />
+               <span>GDPR</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/calendar-days.svg" width="20" align="center" />
+               <span>Date</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/lock-closed.svg" width="20" align="center" />
+               <span>Security</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/circle-stack.svg" width="20" align="center" />
+               <span>Size</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/folder-arrow-down.svg" width="20" align="center" />
+               <span>Link</span>
+            </th>
          </tr>
          <tr align="center">
             <td>H.05</td>
             <td nowrap>04 May 2026</td>
             <td nowrap>01 May 2026</td>
             <td nowrap>4 GB</td>
-            <td><a href="https://gauss-opexcostmanual-sg.allawnofs.com/remove-d6a038a8d8f1a6f0cd119046c7cf5361/ota/26/05/06/2b71c059-0feb-440e-b1fa-86fff872fb5b.zip">Download</a></td>
+            <td nowrap>
+               <a href="https://gauss-opexcostmanual-sg.allawnofs.com/remove-d6a038a8d8f1a6f0cd119046c7cf5361/ota/26/05/06/2b71c059-0feb-440e-b1fa-86fff872fb5b.zip">Download</a>
+            </td>
          </tr>
          <tr align="center">
             <td>H.01</td>
@@ -218,15 +258,31 @@
       <thead>
          <tr>
             <th colspan="5" name="export--android-14">
-               Android 14
+               <img src="https://cdn.simpleicons.org/android" width="30" align="center" />
+               <span>Android 14</span>
             </th>
          </tr>
-         <tr align="center">
-            <th>Export</th>
-            <th>Date</th>
-            <th>Security</th>
-            <th>Size</th>
-            <th>Download</th>
+         <tr>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/globe-alt.svg" width="20" align="center" />
+               <span>Export</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/calendar-days.svg" width="20" align="center" />
+               <span>Date</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/lock-closed.svg" width="20" align="center" />
+               <span>Security</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/circle-stack.svg" width="20" align="center" />
+               <span>Size</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/folder-arrow-down.svg" width="20" align="center" />
+               <span>Link</span>
+            </th>
          </tr>
       </thead>
       <tbody>
@@ -317,13 +373,29 @@
          <tr align="center">
             <th colspan="5" name="gdpr--android-14">&nbsp;</th>
          </tr>
-         <tr align="center">
-            <th>GDPR</th>
-            <th>Date</th>
-            <th>Security</th>
-            <th>Size</th>
-            <th>Download</th>
+         <tr>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/shield-check.svg" width="20" align="center" />
+               <span>GDPR</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/calendar-days.svg" width="20" align="center" />
+               <span>Date</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/lock-closed.svg" width="20" align="center" />
+               <span>Security</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/circle-stack.svg" width="20" align="center" />
+               <span>Size</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/folder-arrow-down.svg" width="20" align="center" />
+               <span>Link</span>
+            </th>
          </tr>
+         </thead>
          <tr align="center">
             <td>C.96</td>
             <td nowrap>18 Nov 2025</td>
@@ -387,15 +459,30 @@
       <thead>
          <tr>
             <th colspan="5" name="export--android-13">
-               Android 13
-            </th>
+               <img src="https://cdn.simpleicons.org/android" width="30" align="center" />
+               <span>Android 13</span>
          </tr>
-         <tr align="center">
-            <th>Export</th>
-            <th>Date</th>
-            <th>Security</th>
-            <th>Size</th>
-            <th>Download</th>
+         <tr>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/globe-alt.svg" width="20" align="center" />
+               <span>Export</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/calendar-days.svg" width="20" align="center" />
+               <span>Date</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/lock-closed.svg" width="20" align="center" />
+               <span>Security</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/circle-stack.svg" width="20" align="center" />
+               <span>Size</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/folder-arrow-down.svg" width="20" align="center" />
+               <span>Link</span>
+            </th>
          </tr>
       </thead>
       <tbody>
@@ -434,15 +521,30 @@
             <td nowrap>3 GB</td>
             <td><a href="https://gauss-opexcostmanual-sg.allawnofs.com/remove-71dd63e317f9af108117cf60bdcf6dd2/ota/25/01/14/242bfa9a-41d2-437d-ac72-9952bd217eb6.zip">Download</a></td>
          </tr>
-         <tr align="center">
+         <tr>
             <th colspan="5" name="gdpr--android-13">&nbsp;</th>
          </tr>
-         <tr align="center">
-            <th>GDPR</th>
-            <th>Date</th>
-            <th>Security</th>
-            <th>Size</th>
-            <th>Download</th>
+         <tr>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/shield-check.svg" width="20" align="center" />
+               <span>GDPR</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/calendar-days.svg" width="20" align="center" />
+               <span>Date</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/lock-closed.svg" width="20" align="center" />
+               <span>Security</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/circle-stack.svg" width="20" align="center" />
+               <span>Size</span>
+            </th>
+            <th nowrap>
+               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/folder-arrow-down.svg" width="20" align="center" />
+               <span>Link</span>
+            </th>
          </tr>
          <tr align="center">
             <td>A.84</td>
@@ -463,7 +565,7 @@
 
 </div>
 
-<h2 align="center" id="manual-update"><b>Manual system update using an OTA file</b></h2>
+<h2 align="center" id="manual-update">Manual system update using an OTA file</h2>
 
 1. Turn off the internet (Wi-Fi and mobile data).
 2. Clear the data of the "Software Update" app.
