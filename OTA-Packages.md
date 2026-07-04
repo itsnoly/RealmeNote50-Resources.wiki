@@ -6,16 +6,16 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/link.svg" width="23" align="center" /> Links
+<img src="https://api.iconify.design/lucide/link.svg?color=%232563EB" width="25" align="center" /> Links
 - [Telegram Community](https://t.me/RealmeNote50Brazil) (Brazil)
 - [4PDA Discussion Thread](https://4pda.to/forum/index.php?act=findpost&pid=128164099) (Russia)
 - [Advanced Guide](https://github.com/VegaBobo/misc-android-tools/blob/main/note50-guia/Guia.md) (Portuguese)
 
-<img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/book-open.svg" width="23" align="center" /> Credits
+<img src="https://api.iconify.design/lucide/book-open.svg?color=%232563EB" width="25" align="center" /> Credits
 - [Realme OTA](https://github.com/R0rt1z2/realme-ota) - tool used.
 - [BBK Method](https://4pda.to/forum/index.php?showtopic=1032195&st=80#entry134471839) - bypass method for BBK server restrictions.
 
-<img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/heart.svg" width="23" align="center" /> Thanks
+<img src="https://api.iconify.design/lucide/heart.svg?color=%232563EB" width="25" align="center" /> Thanks
 - NTeditor.
 
 <div align="center">
@@ -26,11 +26,11 @@
       <thead>
          <tr>
             <th>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/globe-alt.svg" width="25" align="center" />
+               <img src="https://api.iconify.design/lucide/globe.svg?color=%232563EB" width="23" align="center" />
                <span>Export</span>
             </th>
             <th>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/shield-check.svg" width="25" align="center" />
+               <img src="https://api.iconify.design/lucide/shield-check.svg?color=%232563EB" width="23" align="center" />
                <span>GDPR</span>
             </th>
          </tr>
@@ -70,29 +70,29 @@
       <thead>
          <tr>
             <th colspan="5" name="export--android-15">
-               <img src="https://cdn.simpleicons.org/android" width="30" align="center" />
+               <img src="https://cdn.simpleicons.org/android" width="25" align="center" />
                <span>Android 15</span>
             </th>
          </tr>
          <tr>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/globe-alt.svg" width="20" align="center" />
+               <img src="https://api.iconify.design/lucide/globe.svg?color=%232563EB" width="20" align="center" />
                <span>Export</span>
             </th>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/calendar-days.svg" width="20" align="center" />
+               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%232563EB" width="20" align="center" />
                <span>Date</span>
             </th>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/lock-closed.svg" width="20" align="center" />
+               <img src="https://api.iconify.design/lucide/shield.svg?color=%232563EB" width="20" align="center" />
                <span>Security</span>
             </th>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/circle-stack.svg" width="20" align="center" />
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%232563EB" width="20" align="center" />
                <span>Size</span>
             </th>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/folder-arrow-down.svg" width="20" align="center" />
+               <img src="https://api.iconify.design/lucide/download.svg?color=%232563EB" width="20" align="center" />
                <span>Link</span>
             </th>
          </tr>
@@ -166,23 +166,23 @@
          </tr>
          <tr>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/shield-check.svg" width="20" align="center" />
+               <img src="https://api.iconify.design/lucide/shield-check.svg?color=%232563EB" width="20" align="center" />
                <span>GDPR</span>
             </th>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/calendar-days.svg" width="20" align="center" />
+               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%232563EB" width="20" align="center" />
                <span>Date</span>
             </th>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/lock-closed.svg" width="20" align="center" />
+               <img src="https://api.iconify.design/lucide/shield.svg?color=%232563EB" width="20" align="center" />
                <span>Security</span>
             </th>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/circle-stack.svg" width="20" align="center" />
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%232563EB" width="20" align="center" />
                <span>Size</span>
             </th>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/folder-arrow-down.svg" width="20" align="center" />
+               <img src="https://api.iconify.design/lucide/download.svg?color=%232563EB" width="20" align="center" />
                <span>Link</span>
             </th>
          </tr>
@@ -258,29 +258,29 @@
       <thead>
          <tr>
             <th colspan="5" name="export--android-14">
-               <img src="https://cdn.simpleicons.org/android" width="30" align="center" />
+               <img src="https://cdn.simpleicons.org/android" width="25" align="center" />
                <span>Android 14</span>
             </th>
          </tr>
          <tr>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/globe-alt.svg" width="20" align="center" />
+               <img src="https://api.iconify.design/lucide/globe.svg?color=%232563EB" width="20" align="center" />
                <span>Export</span>
             </th>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/calendar-days.svg" width="20" align="center" />
+               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%232563EB" width="20" align="center" />
                <span>Date</span>
             </th>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/lock-closed.svg" width="20" align="center" />
+               <img src="https://api.iconify.design/lucide/shield.svg?color=%232563EB" width="20" align="center" />
                <span>Security</span>
             </th>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/circle-stack.svg" width="20" align="center" />
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%232563EB" width="20" align="center" />
                <span>Size</span>
             </th>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/folder-arrow-down.svg" width="20" align="center" />
+               <img src="https://api.iconify.design/lucide/download.svg?color=%232563EB" width="20" align="center" />
                <span>Link</span>
             </th>
          </tr>
@@ -375,23 +375,23 @@
          </tr>
          <tr>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/shield-check.svg" width="20" align="center" />
+               <img src="https://api.iconify.design/lucide/shield-check.svg?color=%232563EB" width="20" align="center" />
                <span>GDPR</span>
             </th>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/calendar-days.svg" width="20" align="center" />
+               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%232563EB" width="20" align="center" />
                <span>Date</span>
             </th>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/lock-closed.svg" width="20" align="center" />
+               <img src="https://api.iconify.design/lucide/shield.svg?color=%232563EB" width="20" align="center" />
                <span>Security</span>
             </th>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/circle-stack.svg" width="20" align="center" />
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%232563EB" width="20" align="center" />
                <span>Size</span>
             </th>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/folder-arrow-down.svg" width="20" align="center" />
+               <img src="https://api.iconify.design/lucide/download.svg?color=%232563EB" width="20" align="center" />
                <span>Link</span>
             </th>
          </tr>
@@ -459,28 +459,28 @@
       <thead>
          <tr>
             <th colspan="5" name="export--android-13">
-               <img src="https://cdn.simpleicons.org/android" width="30" align="center" />
+               <img src="https://cdn.simpleicons.org/android" width="25" align="center" />
                <span>Android 13</span>
          </tr>
          <tr>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/globe-alt.svg" width="20" align="center" />
+               <img src="https://api.iconify.design/lucide/globe.svg?color=%232563EB" width="20" align="center" />
                <span>Export</span>
             </th>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/calendar-days.svg" width="20" align="center" />
+               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%232563EB" width="20" align="center" />
                <span>Date</span>
             </th>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/lock-closed.svg" width="20" align="center" />
+               <img src="https://api.iconify.design/lucide/shield.svg?color=%232563EB" width="20" align="center" />
                <span>Security</span>
             </th>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/circle-stack.svg" width="20" align="center" />
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%232563EB" width="20" align="center" />
                <span>Size</span>
             </th>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/folder-arrow-down.svg" width="20" align="center" />
+               <img src="https://api.iconify.design/lucide/download.svg?color=%232563EB" width="20" align="center" />
                <span>Link</span>
             </th>
          </tr>
@@ -526,23 +526,23 @@
          </tr>
          <tr>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/shield-check.svg" width="20" align="center" />
+               <img src="https://api.iconify.design/lucide/shield-check.svg?color=%232563EB" width="20" align="center" />
                <span>GDPR</span>
             </th>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/calendar-days.svg" width="20" align="center" />
+               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%232563EB" width="20" align="center" />
                <span>Date</span>
             </th>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/lock-closed.svg" width="20" align="center" />
+               <img src="https://api.iconify.design/lucide/shield.svg?color=%232563EB" width="20" align="center" />
                <span>Security</span>
             </th>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/circle-stack.svg" width="20" align="center" />
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%232563EB" width="20" align="center" />
                <span>Size</span>
             </th>
             <th nowrap>
-               <img src="https://raw.githubusercontent.com/tailwindlabs/heroicons/master/optimized/24/outline/folder-arrow-down.svg" width="20" align="center" />
+               <img src="https://api.iconify.design/lucide/download.svg?color=%232563EB" width="20" align="center" />
                <span>Link</span>
             </th>
          </tr>
