@@ -22,15 +22,14 @@
       <thead>
          <tr>
             <th>
-               <img src="https://api.iconify.design/lucide/globe.svg?color=%237C3AED" width="23" align="center" />
-               <span>Export</span>
+               <img src="https://api.iconify.design/lucide/globe.svg?color=%232563EB" width="20" align="center" />&nbsp;Export
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/shield-check.svg?color=%237C3AED" width="23" align="center" />
-               <span>GDPR</span>
+               <img src="https://api.iconify.design/lucide/shield-check.svg?color=%232563EB" width="20" align="center" />&nbsp;GDPR
             </th>
          </tr>
       </thead>
+      <tbody>
       <tbody>
          <tr>
             <td><a href="#export--android-15">Android 15</a></td>
@@ -61,36 +60,28 @@
       <thead>
          <tr>
             <th colspan="5" name="export--android-15">
-               <img src="https://cdn.simpleicons.org/android" width="25" align="center" />
-               <span>Android 15</span>
-            </th>
-         </tr>
+               <img src="https://cdn.simpleicons.org/android" width="30" align="center" />&nbsp;Android 15
          <tr>
-            <th nowrap>
-               <img src="https://api.iconify.design/lucide/globe.svg?color=%237C3AED" width="20" align="center" />
-               <span>Export</span>
+            <th>
+               <img src="https://api.iconify.design/lucide/globe.svg?color=%237C3AED" width="20" align="center" />&nbsp;Export
             </th>
-            <th nowrap>
-               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%237C3AED" width="20" align="center" />
-               <span>Date</span>
+            <th>
+               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%237C3AED" width="20" align="center" />&nbsp;Date
             </th>
-            <th nowrap>
-               <img src="https://api.iconify.design/lucide/shield.svg?color=%237C3AED" width="20" align="center" />
-               <span>Security</span>
+            <th>
+               <img src="https://api.iconify.design/lucide/shield.svg?color=%237C3AED" width="20" align="center" />&nbsp;Security
             </th>
-            <th nowrap>
-               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%237C3AED" width="20" align="center" />
-               <span>Size</span>
+            <th>
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%237C3AED" width="20" align="center" />&nbsp;Size
             </th>
-            <th nowrap>
-               <img src="https://api.iconify.design/lucide/download.svg?color=%237C3AED" width="20" align="center" />
-               <span>Link</span>
+            <th>
+               <img src="https://api.iconify.design/lucide/download.svg?color=%237C3AED" width="20" align="center" />&nbsp;Link
             </th>
          </tr>
       </thead>
       <tbody>
          <tr align="center">
-            <td>H.01</td>
+            <td>H.01(EEA)</td>
             <td nowrap>15 Mar 2026</td>
             <td nowrap>01 Mar 2026</td>
             <td nowrap>7 GB</td>
@@ -103,30 +94,23 @@
       <thead>
          <tr>
             <th colspan="5" name="export--android-14">
-               <img src="https://cdn.simpleicons.org/android" width="25" align="center" />
-               <span>Android 14</span>
+               <img src="https://cdn.simpleicons.org/android" width="30" align="center" />&nbsp;Android 14
             </th>
-         </tr>
          <tr>
-            <th nowrap>
-               <img src="https://api.iconify.design/lucide/globe.svg?color=%237C3AED" width="20" align="center" />
-               <span>Export</span>
+            <th>
+               <img src="https://api.iconify.design/lucide/globe.svg?color=%237C3AED" width="20" align="center" />&nbsp;Export
             </th>
-            <th nowrap>
-               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%237C3AED" width="20" align="center" />
-               <span>Date</span>
+            <th>
+               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%237C3AED" width="20" align="center" />&nbsp;Date
             </th>
-            <th nowrap>
-               <img src="https://api.iconify.design/lucide/shield.svg?color=%237C3AED" width="20" align="center" />
-               <span>Security</span>
+            <th>
+               <img src="https://api.iconify.design/lucide/shield.svg?color=%237C3AED" width="20" align="center" />&nbsp;Security
             </th>
-            <th nowrap>
-               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%237C3AED" width="20" align="center" />
-               <span>Size</span>
+            <th>
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%237C3AED" width="20" align="center" />&nbsp;Size
             </th>
-            <th nowrap>
-               <img src="https://api.iconify.design/lucide/download.svg?color=%237C3AED" width="20" align="center" />
-               <span>Link</span>
+            <th>
+               <img src="https://api.iconify.design/lucide/download.svg?color=%237C3AED" width="20" align="center" />&nbsp;Link
             </th>
          </tr>
       </thead>
@@ -163,26 +147,22 @@
             <th colspan="5" name="gdpr--android-14">&nbsp;</th>
          </tr>
          <tr>
-            <th nowrap>
-               <img src="https://api.iconify.design/lucide/shield-check.svg?color=%237C3AED" width="20" align="center" />
-               <span>GDPR</span>
+            <th>
+               <img src="https://api.iconify.design/lucide/globe.svg?color=%237C3AED" width="20" align="center" />&nbsp;GDPR
             </th>
-            <th nowrap>
-               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%237C3AED" width="20" align="center" />
-               <span>Date</span>
+            <th>
+               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%237C3AED" width="20" align="center" />&nbsp;Date
             </th>
-            <th nowrap>
-               <img src="https://api.iconify.design/lucide/shield.svg?color=%237C3AED" width="20" align="center" />
-               <span>Security</span>
+            <th>
+               <img src="https://api.iconify.design/lucide/shield.svg?color=%237C3AED" width="20" align="center" />&nbsp;Security
             </th>
-            <th nowrap>
-               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%237C3AED" width="20" align="center" />
-               <span>Size</span>
+            <th>
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%237C3AED" width="20" align="center" />&nbsp;Size
             </th>
-            <th nowrap>
-               <img src="https://api.iconify.design/lucide/download.svg?color=%237C3AED" width="20" align="center" />
-               <span>Link</span>
+            <th>
+               <img src="https://api.iconify.design/lucide/download.svg?color=%237C3AED" width="20" align="center" />&nbsp;Link
             </th>
+         </tr>
          <tr align="center">
             <td>C.78</td>
             <td nowrap>26 May 2025</td>
@@ -204,30 +184,23 @@
       <thead>
          <tr>
             <th colspan="5" name="export--android-13">
-               <img src="https://cdn.simpleicons.org/android" width="25" align="center" />
-               <span>Android 13</span>
+               <img src="https://cdn.simpleicons.org/android" width="30" align="center" />&nbsp;Android 13
             </th>
-         </tr>
          <tr>
-            <th nowrap>
-               <img src="https://api.iconify.design/lucide/globe.svg?color=%237C3AED" width="20" align="center" />
-               <span>Export</span>
+            <th>
+               <img src="https://api.iconify.design/lucide/globe.svg?color=%237C3AED" width="20" align="center" />&nbsp;Export
             </th>
-            <th nowrap>
-               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%237C3AED" width="20" align="center" />
-               <span>Date</span>
+            <th>
+               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%237C3AED" width="20" align="center" />&nbsp;Date
             </th>
-            <th nowrap>
-               <img src="https://api.iconify.design/lucide/shield.svg?color=%237C3AED" width="20" align="center" />
-               <span>Security</span>
+            <th>
+               <img src="https://api.iconify.design/lucide/shield.svg?color=%237C3AED" width="20" align="center" />&nbsp;Security
             </th>
-            <th nowrap>
-               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%237C3AED" width="20" align="center" />
-               <span>Size</span>
+            <th>
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%237C3AED" width="20" align="center" />&nbsp;Size
             </th>
-            <th nowrap>
-               <img src="https://api.iconify.design/lucide/download.svg?color=%237C3AED" width="20" align="center" />
-               <span>Link</span>
+            <th>
+               <img src="https://api.iconify.design/lucide/download.svg?color=%237C3AED" width="20" align="center" />&nbsp;Link
             </th>
          </tr>
       </thead>
@@ -362,26 +335,22 @@
             <th colspan="5" name="gdpr--android-13">&nbsp;</th>
          </tr>
          <tr>
-            <th nowrap>
-               <img src="https://api.iconify.design/lucide/shield-check.svg?color=%237C3AED" width="20" align="center" />
-               <span>GDPR</span>
+            <th>
+               <img src="https://api.iconify.design/lucide/globe.svg?color=%237C3AED" width="20" align="center" />&nbsp;Export
             </th>
-            <th nowrap>
-               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%237C3AED" width="20" align="center" />
-               <span>Date</span>
+            <th>
+               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%237C3AED" width="20" align="center" />&nbsp;Date
             </th>
-            <th nowrap>
-               <img src="https://api.iconify.design/lucide/shield.svg?color=%237C3AED" width="20" align="center" />
-               <span>Security</span>
+            <th>
+               <img src="https://api.iconify.design/lucide/shield.svg?color=%237C3AED" width="20" align="center" />&nbsp;Security
             </th>
-            <th nowrap>
-               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%237C3AED" width="20" align="center" />
-               <span>Size</span>
+            <th>
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%237C3AED" width="20" align="center" />&nbsp;Size
             </th>
-            <th nowrap>
-               <img src="https://api.iconify.design/lucide/download.svg?color=%237C3AED" width="20" align="center" />
-               <span>Link</span>
+            <th>
+               <img src="https://api.iconify.design/lucide/download.svg?color=%237C3AED" width="20" align="center" />&nbsp;Link
             </th>
+         </tr>
          <tr align="center">
             <td>A.66</td>
             <td nowrap>11 Sep 2024</td>
