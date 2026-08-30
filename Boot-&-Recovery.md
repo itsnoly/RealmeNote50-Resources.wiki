@@ -150,28 +150,28 @@
          </tr>
          <tr align="center">
             <td>H.07</td>
-            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/H.07/boot.zip">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/GDPR/H.07/boot.zip">Download</a></td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/GDPR/H.07/vendor_boot.zip">Download</a></td>
          </tr>
          <tr align="center">
             <td>H.06</td>
-            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/H.06/boot.zip">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/GDPR/H.06/boot.zip">Download</a></td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/GDPR/H.06/vendor_boot.zip">Download</a></td>
          </tr>
          <tr align="center">
             <td>H.05</td>
-            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/H.05/boot.zip">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/GDPR/H.05/boot.zip">Download</a></td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/GDPR/H.05/vendor_boot.zip">Download</a></td>
          </tr>
          <tr align="center">
             <td>H.01</td>
-            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/H.01/boot.zip">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/GDPR/H.01/boot.zip">Download</a></td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/GDPR/H.01/vendor_boot.zip">Download</a></td>
          </tr>
          <tr align="center">
             <td>F.99</td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/GDPR/F.99/boot.zip">Download</a></td>
-            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/F.99/vendor_boot.zip">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/GDPR/F.99/vendor_boot.zip">Download</a></td>
          </tr>
          <tr align="center">
             <td>F.98</td>
