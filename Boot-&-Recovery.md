@@ -79,6 +79,16 @@
       </thead>
       <tbody>
          <tr align="center">
+            <td>H.07</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/H.07/boot.zip">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/H.07/vendor_boot.zip">Download</a></td>
+         </tr>
+         <tr align="center">
+            <td>H.06</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/H.06/boot.zip">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/H.06/vendor_boot.zip">Download</a></td>
+         </tr>
+         <tr align="center">
             <td>H.05</td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/H.05/boot.zip">Download</a></td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/H.05/vendor_boot.zip">Download</a></td>
@@ -137,6 +147,16 @@
             <th>
                <img src="https://api.iconify.design/lucide/file-archive.svg?color=%236B7280" width="20" align="center" />&nbsp;Recovery
             </th>
+         </tr>
+         <tr align="center">
+            <td>H.07</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/H.07/boot.zip">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/GDPR/H.07/vendor_boot.zip">Download</a></td>
+         </tr>
+         <tr align="center">
+            <td>H.06</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/H.06/boot.zip">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/GDPR/H.06/vendor_boot.zip">Download</a></td>
          </tr>
          <tr align="center">
             <td>H.05</td>
