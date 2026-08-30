@@ -139,7 +139,7 @@
          </tr>
          <tr>
             <th>
-               <img src="https://api.iconify.design/lucide/globe.svg?color=%236B7280" width="20" align="center" />&nbsp;GDPR
+               <img src="https://api.iconify.design/lucide/shield-check.svg?color=%236B7280" width="20" align="center" />&nbsp;GDPR
             </th>
             <th>
                <img src="https://api.iconify.design/lucide/file-archive.svg?color=%236B7280" width="20" align="center" />&nbsp;Boot
@@ -292,7 +292,7 @@
          </tr>
          <tr>
             <th>
-               <img src="https://api.iconify.design/lucide/globe.svg?color=%236B7280" width="20" align="center" />&nbsp;GDPR
+               <img src="https://api.iconify.design/lucide/shield-check.svg?color=%236B7280" width="20" align="center" />&nbsp;GDPR
             </th>
             <th>
                <img src="https://api.iconify.design/lucide/file-archive.svg?color=%236B7280" width="20" align="center" />&nbsp;Boot
@@ -403,7 +403,7 @@
          </tr>
          <tr>
             <th>
-               <img src="https://api.iconify.design/lucide/globe.svg?color=%236B7280" width="20" align="center" />&nbsp;GDPR
+               <img src="https://api.iconify.design/lucide/shield-check.svg?color=%236B7280" width="20" align="center" />&nbsp;GDPR
             </th>
             <th>
                <img src="https://api.iconify.design/lucide/file-archive.svg?color=%236B7280" width="20" align="center" />&nbsp;Boot
