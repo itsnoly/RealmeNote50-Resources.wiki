@@ -1,41 +1,47 @@
 <div align="center">
 
-   ![header](https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/refs/heads/main/images/Boot-Recovery.png)
+   <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/refs/heads/main/images/Boot-Recovery.png" />
 
-   <h2><b>Official Boot & Recovery – Realme Note 50 (RMX3834/EEA)</b></h2>
+   <h2>Official Stock Boot & Recovery - Realme Note 50 (RMX3834/EEA)</h2>
 
 </div>
 
-🌐 **Links & Support:**
+<img src="https://api.iconify.design/lucide/link.svg?color=%236B7280" width="25" align="center" /> Links
 - [Telegram Community](https://t.me/RealmeNote50Brazil) (Brazil)
 - [4PDA Discussion Thread](https://4pda.to/forum/index.php?act=findpost&pid=128164099) (Russia)
 - [Advanced Guide](https://github.com/VegaBobo/misc-android-tools/blob/main/note50-guia/Guia.md) (Portuguese)
 
-♥️ **Acknowledgements:**
-- [Payload Dumper](https://github.com/rcmiku/Payload-Dumper-Compose) — Tool used for extraction.
+<img src="https://api.iconify.design/lucide/book-open.svg?color=%236B7280" width="25" align="center" /> Credit
+- [Payload Dumper](https://github.com/rcmiku/Payload-Dumper-Compose) - Tool used for extraction.
+
+<img src="https://api.iconify.design/lucide/heart.svg?color=%236B7280" width="25" align="center" /> Thanks
 - Munisipyo.
 
 <div align="center">
 
-   <h2><b>Table of Contents</b></h2>
+   <h2>Table of Contents</h2>
 
    <table>
       <thead>
-         <tr align="center">
-            <th>🌍 Export</th>
-            <th>🇪🇺 GDPR</th>
+         <tr>
+            <th>
+               <img src="https://api.iconify.design/lucide/globe.svg?color=%236B7280" width="20" align="center" />&nbsp;Export
+            </th>
+            <th>
+               <img src="https://api.iconify.design/lucide/shield-check.svg?color=%236B7280" width="20" align="center" />&nbsp;GDPR
+            </th>
          </tr>
       </thead>
       <tbody>
-         <tr align="center">
+         <tr>
             <td><a href="#export--android-15">Android 15</a></td>
             <td><a href="#gdpr--android-15">Android 15</a></td>
          </tr>
-         <tr align="center">
+         <tr>
             <td><a href="#export--android-14">Android 14</a></td>
             <td><a href="#gdpr--android-14">Android 14</a></td>
          </tr>
-         <tr align="center">
+         <tr>
             <td><a href="#export--android-13">Android 13</a></td>
             <td><a href="#gdpr--android-13">Android 13</a></td>
          </tr>
@@ -50,22 +56,43 @@
 
 <div align="center">
 
-   <h2><b>Boot & Recovery</b></h2>
+   <h2>Stock Boot & Recovery</h2>
 
    <table>
       <thead>
-         <tr align="center">
+         <tr>
             <th colspan="3" name="export--android-15">
-               Android 15
+               <img src="https://cdn.simpleicons.org/android" width="30" align="center" />&nbsp;Android 15
             </th>
          </tr>
-         <tr align="center">
-            <th>Export</th>
-            <th>Boot</th>
-            <th>Recovery</th>
+         <tr>
+            <th>
+               <img src="https://api.iconify.design/lucide/globe.svg?color=%236B7280" width="20" align="center" />&nbsp;Export
+            </th>
+            <th>
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%236B7280" width="20" align="center" />&nbsp;Boot
+            </th>
+            <th>
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%236B7280" width="20" align="center" />&nbsp;Recovery
+            </th>
          </tr>
       </thead>
       <tbody>
+         <tr align="center">
+            <td>H.05</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/H.05/boot.zip">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/H.05/vendor_boot.zip">Download</a></td>
+         </tr>
+         <tr align="center">
+            <td>H.01</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/H.01/boot.zip">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/H.01/vendor_boot.zip">Download</a></td>
+         </tr>
+         <tr align="center">
+            <td>F.99</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/F.99/boot.zip">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/F.99/vendor_boot.zip">Download</a></td>
+         </tr>
          <tr align="center">
             <td>F.98</td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/F.98/boot.zip">Download</a></td>
@@ -96,13 +123,35 @@
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/F.91/boot.zip">Download</a></td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/F.91/vendor_boot.zip">Download</a></td>
          </tr>
-         <tr align="center">
-            <th colspan="3" name="gdpr--android-15">&nbsp;</th>
+         <tr>
+            <th colspan="3" name="gdpr--android-15">
+            </th>
+         </tr>
+         <tr>
+            <th>
+               <img src="https://api.iconify.design/lucide/globe.svg?color=%236B7280" width="20" align="center" />&nbsp;GDPR
+            </th>
+            <th>
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%236B7280" width="20" align="center" />&nbsp;Boot
+            </th>
+            <th>
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%236B7280" width="20" align="center" />&nbsp;Recovery
+            </th>
          </tr>
          <tr align="center">
-            <th>GDPR</th>
-            <th>Boot</th>
-            <th>Recovery</th>
+            <td>H.05</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/H.05/boot.zip">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/GDPR/H.05/vendor_boot.zip">Download</a></td>
+         </tr>
+         <tr align="center">
+            <td>H.01</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/H.01/boot.zip">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/GDPR/H.01/vendor_boot.zip">Download</a></td>
+         </tr>
+         <tr align="center">
+            <td>F.99</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/GDPR/F.99/boot.zip">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/F.99/vendor_boot.zip">Download</a></td>
          </tr>
          <tr align="center">
             <td>F.98</td>
@@ -139,15 +188,21 @@
    <br>
    <table>
       <thead>
-         <tr align="center">
+         <tr>
             <th colspan="3" name="export--android-14">
-               Android 14
+               <img src="https://cdn.simpleicons.org/android" width="30" align="center" />&nbsp;Android 14
             </th>
          </tr>
-         <tr align="center">
-            <th>Export</th>
-            <th>Boot</th>
-            <th>Recovery</th>
+         <tr>
+            <th>
+               <img src="https://api.iconify.design/lucide/globe.svg?color=%236B7280" width="20" align="center" />&nbsp;Export
+            </th>
+            <th>
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%236B7280" width="20" align="center" />&nbsp;Boot
+            </th>
+            <th>
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%236B7280" width="20" align="center" />&nbsp;Recovery
+            </th>
          </tr>
       </thead>
       <tbody>
@@ -211,13 +266,20 @@
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-14/Export/C.62/boot.zip">Download</a></td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-14/Export/C.62/vendor_boot.zip">Download</a></td>
          </tr>
-         <tr align="center">
-            <th colspan="3" name="gdpr--android-14">&nbsp;</th>
+         <tr>
+            <th colspan="3" name="gdpr--android-14">
+            </th>
          </tr>
-         <tr align="center">
-            <th>GDPR</th>
-            <th>Boot</th>
-            <th>Recovery</th>
+         <tr>
+            <th>
+               <img src="https://api.iconify.design/lucide/globe.svg?color=%236B7280" width="20" align="center" />&nbsp;GDPR
+            </th>
+            <th>
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%236B7280" width="20" align="center" />&nbsp;Boot
+            </th>
+            <th>
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%236B7280" width="20" align="center" />&nbsp;Recovery
+            </th>
          </tr>
          <tr align="center">
             <td>C.96</td>
@@ -264,15 +326,21 @@
    <br>
    <table>
       <thead>
-         <tr align="center">
+         <tr>
             <th colspan="3" name="export--android-13">
-               Android 13
+               <img src="https://cdn.simpleicons.org/android" width="30" align="center" />&nbsp;Android 13
             </th>
          </tr>
-         <tr align="center">
-            <th>Export</th>
-            <th>Boot</th>
-            <th>Recovery</th>
+         <tr>
+            <th>
+               <img src="https://api.iconify.design/lucide/globe.svg?color=%236B7280" width="20" align="center" />&nbsp;Export
+            </th>
+            <th>
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%236B7280" width="20" align="center" />&nbsp;Boot
+            </th>
+            <th>
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%236B7280" width="20" align="center" />&nbsp;Recovery
+            </th>
          </tr>
       </thead>
       <tbody>
@@ -304,20 +372,25 @@
          <tr align="center">
             <td>A.65</td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.65/boot.zip">Download</a></td>
-            <td>×</td>
          </tr>
          <tr align="center">
             <td>A.27</td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.27/boot.zip">Download</a></td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.27/vendor_boot.zip">Download</a></td>
          </tr>
-         <tr align="center">
-            <th colspan="3" name="gdpr--android-13">&nbsp;</th>
+         <tr>
+            <th colspan="3" name="gdpr--android-13">
          </tr>
-         <tr align="center">
-            <th>GDPR</th>
-            <th>Boot</th>
-            <th>Recovery</th>
+         <tr>
+            <th>
+               <img src="https://api.iconify.design/lucide/globe.svg?color=%236B7280" width="20" align="center" />&nbsp;GDPR
+            </th>
+            <th>
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%236B7280" width="20" align="center" />&nbsp;Boot
+            </th>
+            <th>
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%236B7280" width="20" align="center" />&nbsp;Recovery
+            </th>
          </tr>
          <tr align="center">
             <td>A.84</td>
