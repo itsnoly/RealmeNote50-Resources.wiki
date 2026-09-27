@@ -1,17 +1,25 @@
 <div align="center">
 
-   <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/refs/heads/main/images/firmware.png" />
+   <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/refs/heads/main/assets/firmware.png" />
 
    <h2>Official Stock Firmware - Realme Note 50 (RMX3834/EEA)</h2>
 
+
+   <p>
+      <a href="Home"><img src="https://api.iconify.design/lucide/home.svg?color=%23F59E0B" width="18" align="center" /> <b>Home</b></a> &nbsp;•&nbsp;
+      <a href="OTA-Packages"><img src="https://api.iconify.design/lucide/package.svg?color=%23F59E0B" width="18" align="center" /> <b>OTA Packages</b></a> &nbsp;•&nbsp;
+      <a href="Firmware"><img src="https://api.iconify.design/lucide/hard-drive.svg?color=%23F59E0B" width="18" align="center" /> <b>Firmware</b></a> &nbsp;•&nbsp;
+      <a href="Boot-&-Recovery"><img src="https://api.iconify.design/lucide/zap.svg?color=%23F59E0B" width="18" align="center" /> <b>Boot & Recovery</b></a>
+   </p>
+
 </div>
 
-<img src="https://api.iconify.design/lucide/link.svg?color=%237C3AED" width="25" align="center" /> Links
+<img src="https://api.iconify.design/lucide/link.svg?color=%23F59E0B" width="22" align="center" /> Links
 - [Telegram Community](https://t.me/RealmeNote50Brazil) (Brazil)
 - [4PDA Discussion Thread](https://4pda.to/forum/index.php?act=findpost&pid=128164099) (Russia)
 - [Advanced Guide](https://github.com/VegaBobo/misc-android-tools/blob/main/note50-guia/Guia.md) (Portuguese)
 
-<img src="https://api.iconify.design/lucide/heart.svg?color=%237C3AED" width="25" align="center" /> Thanks
+<img src="https://api.iconify.design/lucide/heart.svg?color=%23F59E0B" width="22" align="center" /> Thanks
 - Dimitri, [João](https://github.com/sudo-joaopuser), [Leandro](https://github.com/NoisPv) and NTeditor.
 
 <div align="center">
@@ -22,18 +30,17 @@
       <thead>
          <tr>
             <th>
-               <img src="https://api.iconify.design/lucide/globe.svg?color=%232563EB" width="20" align="center" />&nbsp;Export
+               <img src="https://api.iconify.design/lucide/globe.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Export
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/shield-check.svg?color=%232563EB" width="20" align="center" />&nbsp;GDPR
+               <img src="https://api.iconify.design/lucide/shield-check.svg?color=%23F59E0B" width="18" align="center" />&nbsp;GDPR
             </th>
          </tr>
       </thead>
       <tbody>
-      <tbody>
          <tr>
             <td><a href="#export--android-15">Android 15</a></td>
-            <td><a href="#"></a></td>
+            <td>-</td>
          </tr>
          <tr>
             <td><a href="#export--android-14">Android 14</a></td>
@@ -60,22 +67,22 @@
       <thead>
          <tr>
             <th colspan="5" name="export--android-15">
-               <img src="https://cdn.simpleicons.org/android" width="30" align="center" />&nbsp;Android 15
+               <img src="https://cdn.simpleicons.org/android" width="24" align="center" />&nbsp;Android 15
          <tr>
             <th>
-               <img src="https://api.iconify.design/lucide/globe.svg?color=%237C3AED" width="20" align="center" />&nbsp;Export
+               <img src="https://api.iconify.design/lucide/globe.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Export
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%237C3AED" width="20" align="center" />&nbsp;Date
+               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Date
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/shield.svg?color=%237C3AED" width="20" align="center" />&nbsp;Security
+               <img src="https://api.iconify.design/lucide/shield.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Security
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%237C3AED" width="20" align="center" />&nbsp;Size
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Size
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/download.svg?color=%237C3AED" width="20" align="center" />&nbsp;Link
+               <img src="https://api.iconify.design/lucide/download.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Link
             </th>
          </tr>
       </thead>
@@ -85,7 +92,7 @@
             <td nowrap>15 Mar 2026</td>
             <td nowrap>01 Mar 2026</td>
             <td nowrap>7 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834export_15_H.01_2026031212172400.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834export_15_H.01_2026031212172400.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
       </tbody>
    </table>
@@ -94,23 +101,23 @@
       <thead>
          <tr>
             <th colspan="5" name="export--android-14">
-               <img src="https://cdn.simpleicons.org/android" width="30" align="center" />&nbsp;Android 14
+               <img src="https://cdn.simpleicons.org/android" width="24" align="center" />&nbsp;Android 14
             </th>
          <tr>
             <th>
-               <img src="https://api.iconify.design/lucide/globe.svg?color=%237C3AED" width="20" align="center" />&nbsp;Export
+               <img src="https://api.iconify.design/lucide/globe.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Export
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%237C3AED" width="20" align="center" />&nbsp;Date
+               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Date
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/shield.svg?color=%237C3AED" width="20" align="center" />&nbsp;Security
+               <img src="https://api.iconify.design/lucide/shield.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Security
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%237C3AED" width="20" align="center" />&nbsp;Size
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Size
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/download.svg?color=%237C3AED" width="20" align="center" />&nbsp;Link
+               <img src="https://api.iconify.design/lucide/download.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Link
             </th>
          </tr>
       </thead>
@@ -120,47 +127,47 @@
             <td nowrap>26 My 2025</td>
             <td nowrap>01 Jun 2025</td>
             <td nowrap>24 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834export_14_C.78_20250526230617.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834export_14_C.78_20250526230617.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <td>C.73</td>
             <td nowrap>17 Feb 2025</td>
             <td nowrap>01 Feb 2025</td>
             <td nowrap>24 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834export_14_C.73_20250217091945.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834export_14_C.73_20250217091945.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <td>C.65</td>
             <td nowrap>13 Nov 2024</td>
             <td nowrap>05 Nov 2024</td>
             <td nowrap>24 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834export_14_C.65_20241113145436.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834export_14_C.65_20241113145436.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <td>C.13</td>
             <td nowrap>05 Aug 2024</td>
             <td nowrap>05 Jul 2024</td>
             <td nowrap>24 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834export_14_C.13_20240805172952.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834export_14_C.13_20240805172952.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <th colspan="5" name="gdpr--android-14">&nbsp;</th>
          </tr>
          <tr>
             <th>
-               <img src="https://api.iconify.design/lucide/globe.svg?color=%237C3AED" width="20" align="center" />&nbsp;GDPR
+               <img src="https://api.iconify.design/lucide/globe.svg?color=%23F59E0B" width="18" align="center" />&nbsp;GDPR
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%237C3AED" width="20" align="center" />&nbsp;Date
+               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Date
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/shield.svg?color=%237C3AED" width="20" align="center" />&nbsp;Security
+               <img src="https://api.iconify.design/lucide/shield.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Security
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%237C3AED" width="20" align="center" />&nbsp;Size
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Size
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/download.svg?color=%237C3AED" width="20" align="center" />&nbsp;Link
+               <img src="https://api.iconify.design/lucide/download.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Link
             </th>
          </tr>
          <tr align="center">
@@ -168,14 +175,14 @@
             <td nowrap>26 May 2025</td>
             <td nowrap>01 Jun 2025</td>
             <td nowrap>10 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834GDPR_14_C.78_20250526230754.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834GDPR_14_C.78_20250526230754.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <td>C.73</td>
             <td nowrap>17 Feb 2025</td>
             <td nowrap>01 Feb 2025</td>
             <td nowrap>10 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834GDPR_14_C.73_20250217091923.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834GDPR_14_C.73_20250217091923.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
       </tbody>
    </table>
@@ -184,23 +191,23 @@
       <thead>
          <tr>
             <th colspan="5" name="export--android-13">
-               <img src="https://cdn.simpleicons.org/android" width="30" align="center" />&nbsp;Android 13
+               <img src="https://cdn.simpleicons.org/android" width="24" align="center" />&nbsp;Android 13
             </th>
          <tr>
             <th>
-               <img src="https://api.iconify.design/lucide/globe.svg?color=%237C3AED" width="20" align="center" />&nbsp;Export
+               <img src="https://api.iconify.design/lucide/globe.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Export
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%237C3AED" width="20" align="center" />&nbsp;Date
+               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Date
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/shield.svg?color=%237C3AED" width="20" align="center" />&nbsp;Security
+               <img src="https://api.iconify.design/lucide/shield.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Security
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%237C3AED" width="20" align="center" />&nbsp;Size
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Size
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/download.svg?color=%237C3AED" width="20" align="center" />&nbsp;Link
+               <img src="https://api.iconify.design/lucide/download.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Link
             </th>
          </tr>
       </thead>
@@ -210,145 +217,145 @@
             <td nowrap>03 Jan 2025</td>
             <td nowrap>05 Nov 2024</td>
             <td nowrap>24 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.85_2025010313003900.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.85_2025010313003900.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <td>A.77</td>
             <td nowrap>28 Nov 2024</td>
             <td nowrap>05 Nov 2024</td>
             <td nowrap>24 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.77_2024112816521700.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.77_2024112816521700.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <td>A.67</td>
             <td nowrap>10 Oct 2024</td>
             <td nowrap>05 Sep 2024</td>
             <td nowrap>24 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.67_2024101017175000.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.67_2024101017175000.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <td>A.65</td>
             <td nowrap>11 Sep 2024</td>
             <td nowrap>05 Sep 2024</td>
             <td nowrap>24 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.65_2024091120135500.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.65_2024091120135500.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <td>A.61</td>
             <td nowrap>22 Jul 2024</td>
             <td nowrap>05 Jul 2024</td>
             <td nowrap>24 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.61_2024072218200500.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.61_2024072218200500.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <td>A.55</td>
             <td nowrap>12 Jul 2024</td>
             <td nowrap>05 Jul 2024</td>
             <td nowrap>24 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.55_2024071222025900.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.55_2024071222025900.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <td>A.53</td>
             <td nowrap>06 Jul 2024</td>
             <td nowrap>05 Jul 2024</td>
             <td nowrap>24 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.53_2024070622493800.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.53_2024070622493800.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <td>A.51</td>
             <td nowrap>14 Jun 2024</td>
             <td nowrap>05 May 2024</td>
             <td nowrap>24 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.51_2024061409291900.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.51_2024061409291900.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <td>A.49</td>
             <td nowrap>06 Jun 2024</td>
             <td nowrap>05 May 2024</td>
             <td nowrap>24 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.49_2024060611131000.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.49_2024060611131000.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <td>A.45</td>
             <td nowrap>27 May 2024</td>
             <td nowrap>05 May 2024</td>
             <td nowrap>24 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.45_2024052717290200.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.45_2024052717290200.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <td>A.39</td>
             <td nowrap>07 May 2024</td>
             <td nowrap>05 May 2024</td>
             <td nowrap>24 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.39_2024050720062100.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.39_2024050720062100.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <td>A.33</td>
             <td nowrap>25 Apr 2024</td>
             <td nowrap>05 May 2024</td>
             <td nowrap>20 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.33_2024042523185000.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.33_2024042523185000.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <td>A.27</td>
             <td nowrap>02 Apr 2024</td>
             <td nowrap>05 Mar 2024</td>
             <td nowrap>20 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.27_2024040212173700.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.27_2024040212173700.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <td>A.23</td>
             <td nowrap>16 Mar 2024</td>
             <td nowrap>05 Mar 2024</td>
             <td nowrap>20 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.23_2024031616273300.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.23_2024031616273300.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <td>A.17</td>
             <td nowrap>07 Feb 2024</td>
             <td nowrap>05 Jan 2024</td>
             <td nowrap>20 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.17_2024020714120000.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.17_2024020714120000.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <td>A.15</td>
             <td nowrap>30 Jan 2024</td>
             <td nowrap>05 Jan 2024</td>
             <td nowrap>20 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.15_2024013015095800.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.15_2024013015095800.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <td>A.13</td>
             <td nowrap>24 Jan 2024</td>
             <td nowrap>05 Jan 2024</td>
             <td nowrap>20 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.13_2024012417383500.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.13_2024012417383500.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <td>A.11</td>
             <td nowrap>12 Jan 2024</td>
             <td nowrap>05 Jan 2024</td>
             <td nowrap>20 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.11_2024011216504800.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834export_13_A.11_2024011216504800.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <th colspan="5" name="gdpr--android-13">&nbsp;</th>
          </tr>
          <tr>
             <th>
-               <img src="https://api.iconify.design/lucide/globe.svg?color=%237C3AED" width="20" align="center" />&nbsp;Export
+               <img src="https://api.iconify.design/lucide/globe.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Export
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%237C3AED" width="20" align="center" />&nbsp;Date
+               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Date
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/shield.svg?color=%237C3AED" width="20" align="center" />&nbsp;Security
+               <img src="https://api.iconify.design/lucide/shield.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Security
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%237C3AED" width="20" align="center" />&nbsp;Size
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Size
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/download.svg?color=%237C3AED" width="20" align="center" />&nbsp;Link
+               <img src="https://api.iconify.design/lucide/download.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Link
             </th>
          </tr>
          <tr align="center">
@@ -356,49 +363,49 @@
             <td nowrap>11 Sep 2024</td>
             <td nowrap>05 Sep 2024</td>
             <td nowrap>10 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834GDPR_13_A.66_2024091120141300.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834GDPR_13_A.66_2024091120141300.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <td>A.54</td>
             <td nowrap>11 Jul 2024</td>
             <td nowrap>05 Jul 2024</td>
             <td nowrap>10 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834GDPR_13_A.54_2024071118340700.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834GDPR_13_A.54_2024071118340700.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <td>A.52</td>
             <td nowrap>02 Jul 2024</td>
             <td nowrap>05 Jul 2024</td>
             <td nowrap>10 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834GDPR_13_A.52_2024070215251300.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834GDPR_13_A.52_2024070215251300.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <td>A.50</td>
             <td nowrap>07 Jun 2024</td>
             <td nowrap>05 May 2024</td>
             <td nowrap>10 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834GDPR_13_A.50_2024060711081800.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834GDPR_13_A.50_2024060711081800.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <td>A.20</td>
             <td nowrap>08 May 2024</td>
             <td nowrap>05 May 2024</td>
             <td nowrap>10 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834GDPR_13_A.20_2024050816452600.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834GDPR_13_A.20_2024050816452600.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <td>A.18</td>
             <td nowrap>02 Apr 2024</td>
             <td nowrap>05 Mar 2024</td>
             <td nowrap>9 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834GDPR_13_A.18_2024040212210100.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834GDPR_13_A.18_2024040212210100.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <td>A.12</td>
             <td nowrap>12 Jan 2024</td>
             <td nowrap>05 Jan 2024</td>
             <td nowrap>10 GB</td>
-            <td><a href="https://rms01.realme.net/sw/RMX3834GDPR_13_A.12_2024011216510600.zip">Download</a></td>
+            <td><a href="https://rms01.realme.net/sw/RMX3834GDPR_13_A.12_2024011216510600.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
       </tbody>
    </table>
