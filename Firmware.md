@@ -40,7 +40,7 @@
       <tbody>
          <tr>
             <td><a href="#export--android-15">Android 15</a></td>
-            <td>-</td>
+            <td>Android 15</td>
          </tr>
          <tr>
             <td><a href="#export--android-14">Android 14</a></td>
@@ -155,7 +155,7 @@
          </tr>
          <tr>
             <th>
-               <img src="https://api.iconify.design/lucide/globe.svg?color=%23F59E0B" width="18" align="center" />&nbsp;GDPR
+               <img src="https://api.iconify.design/lucide/shield-check.svg?color=%23F59E0B" width="18" align="center" />&nbsp;GDPR
             </th>
             <th>
                <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Date
@@ -343,7 +343,7 @@
          </tr>
          <tr>
             <th>
-               <img src="https://api.iconify.design/lucide/globe.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Export
+               <img src="https://api.iconify.design/lucide/shield-check.svg?color=%23F59E0B" width="18" align="center" />&nbsp;GDPR
             </th>
             <th>
                <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Date
