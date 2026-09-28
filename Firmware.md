@@ -6,20 +6,20 @@
 
 
    <p>
-      <a href="Home"><img src="https://api.iconify.design/lucide/home.svg?color=%23F59E0B" width="18" align="center" /> <b>Home</b></a> &nbsp;•&nbsp;
-      <a href="OTA-Packages"><img src="https://api.iconify.design/lucide/package.svg?color=%23F59E0B" width="18" align="center" /> <b>OTA Packages</b></a> &nbsp;•&nbsp;
-      <a href="Firmware"><img src="https://api.iconify.design/lucide/hard-drive.svg?color=%23F59E0B" width="18" align="center" /> <b>Firmware</b></a> &nbsp;•&nbsp;
-      <a href="Boot-&-Recovery"><img src="https://api.iconify.design/lucide/zap.svg?color=%23F59E0B" width="18" align="center" /> <b>Boot & Recovery</b></a>
+      <a href="Home"><img src="https://api.iconify.design/lucide/home.svg?color=%23F59E0B" width="18" align="absmiddle" /> <b>Home</b></a> &nbsp;•&nbsp;
+      <a href="OTA-Packages"><img src="https://api.iconify.design/lucide/package.svg?color=%23F59E0B" width="18" align="absmiddle" /> <b>OTA Packages</b></a> &nbsp;•&nbsp;
+      <a href="Firmware"><img src="https://api.iconify.design/lucide/hard-drive.svg?color=%23F59E0B" width="18" align="absmiddle" /> <b>Firmware</b></a> &nbsp;•&nbsp;
+      <a href="Boot-&-Recovery"><img src="https://api.iconify.design/lucide/zap.svg?color=%23F59E0B" width="18" align="absmiddle" /> <b>Boot & Recovery</b></a>
    </p>
 
 </div>
 
-<img src="https://api.iconify.design/lucide/link.svg?color=%23F59E0B" width="22" align="center" /> Links
+<img src="https://api.iconify.design/lucide/link.svg?color=%23F59E0B" width="22" align="absmiddle" /> Links
 - [Telegram Community](https://t.me/RealmeNote50Brazil) (Brazil)
 - [4PDA Discussion Thread](https://4pda.to/forum/index.php?act=findpost&pid=128164099) (Russia)
 - [Advanced Guide](https://github.com/VegaBobo/misc-android-tools/blob/main/note50-guia/Guia.md) (Portuguese)
 
-<img src="https://api.iconify.design/lucide/heart.svg?color=%23F59E0B" width="22" align="center" /> Thanks
+<img src="https://api.iconify.design/lucide/heart.svg?color=%23F59E0B" width="22" align="absmiddle" /> Thanks
 - Dimitri, [João](https://github.com/sudo-joaopuser), [Leandro](https://github.com/NoisPv) and NTeditor.
 
 <div align="center">
@@ -30,10 +30,10 @@
       <thead>
          <tr>
             <th>
-               <img src="https://api.iconify.design/lucide/globe.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Export
+               <img src="https://api.iconify.design/lucide/globe.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Export
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/shield-check.svg?color=%23F59E0B" width="18" align="center" />&nbsp;GDPR
+               <img src="https://api.iconify.design/lucide/shield-check.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;GDPR
             </th>
          </tr>
       </thead>
@@ -67,22 +67,22 @@
       <thead>
          <tr>
             <th colspan="5" name="export--android-15">
-               <img src="https://cdn.simpleicons.org/android" width="24" align="center" />&nbsp;Android 15
+               <img src="https://cdn.simpleicons.org/android" width="24" align="absmiddle" />&nbsp;Android 15
          <tr>
             <th>
-               <img src="https://api.iconify.design/lucide/globe.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Export
+               <img src="https://api.iconify.design/lucide/globe.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Export
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Date
+               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Date
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/shield.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Security
+               <img src="https://api.iconify.design/lucide/shield.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Security
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Size
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Size
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/download.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Link
+               <img src="https://api.iconify.design/lucide/download.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Link
             </th>
          </tr>
       </thead>
@@ -101,23 +101,23 @@
       <thead>
          <tr>
             <th colspan="5" name="export--android-14">
-               <img src="https://cdn.simpleicons.org/android" width="24" align="center" />&nbsp;Android 14
+               <img src="https://cdn.simpleicons.org/android" width="24" align="absmiddle" />&nbsp;Android 14
             </th>
          <tr>
             <th>
-               <img src="https://api.iconify.design/lucide/globe.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Export
+               <img src="https://api.iconify.design/lucide/globe.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Export
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Date
+               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Date
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/shield.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Security
+               <img src="https://api.iconify.design/lucide/shield.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Security
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Size
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Size
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/download.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Link
+               <img src="https://api.iconify.design/lucide/download.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Link
             </th>
          </tr>
       </thead>
@@ -155,19 +155,19 @@
          </tr>
          <tr>
             <th>
-               <img src="https://api.iconify.design/lucide/shield-check.svg?color=%23F59E0B" width="18" align="center" />&nbsp;GDPR
+               <img src="https://api.iconify.design/lucide/shield-check.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;GDPR
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Date
+               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Date
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/shield.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Security
+               <img src="https://api.iconify.design/lucide/shield.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Security
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Size
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Size
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/download.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Link
+               <img src="https://api.iconify.design/lucide/download.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Link
             </th>
          </tr>
          <tr align="center">
@@ -191,23 +191,23 @@
       <thead>
          <tr>
             <th colspan="5" name="export--android-13">
-               <img src="https://cdn.simpleicons.org/android" width="24" align="center" />&nbsp;Android 13
+               <img src="https://cdn.simpleicons.org/android" width="24" align="absmiddle" />&nbsp;Android 13
             </th>
          <tr>
             <th>
-               <img src="https://api.iconify.design/lucide/globe.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Export
+               <img src="https://api.iconify.design/lucide/globe.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Export
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Date
+               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Date
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/shield.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Security
+               <img src="https://api.iconify.design/lucide/shield.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Security
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Size
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Size
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/download.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Link
+               <img src="https://api.iconify.design/lucide/download.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Link
             </th>
          </tr>
       </thead>
@@ -343,19 +343,19 @@
          </tr>
          <tr>
             <th>
-               <img src="https://api.iconify.design/lucide/shield-check.svg?color=%23F59E0B" width="18" align="center" />&nbsp;GDPR
+               <img src="https://api.iconify.design/lucide/shield-check.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;GDPR
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Date
+               <img src="https://api.iconify.design/lucide/calendar-days.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Date
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/shield.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Security
+               <img src="https://api.iconify.design/lucide/shield.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Security
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Size
+               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Size
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/download.svg?color=%23F59E0B" width="18" align="center" />&nbsp;Link
+               <img src="https://api.iconify.design/lucide/download.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Link
             </th>
          </tr>
          <tr align="center">

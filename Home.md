@@ -10,21 +10,21 @@
 
 ---
 
-## <img src="https://api.iconify.design/lucide/compass.svg?color=%23F59E0B" width="22" align="center" /> Quick Navigation
+## <img src="https://api.iconify.design/lucide/compass.svg?color=%23F59E0B" width="22" align="absmiddle" /> Quick Navigation
 
 | Resource | Description |
 | :--- | :--- |
-| <img src="https://api.iconify.design/lucide/package.svg?color=%23F59E0B" width="18" align="center" /> **[OTA Packages](OTA-Packages)** | Official Over-The-Air update zip packages for Android 13, 14, and 15. |
-| <img src="https://api.iconify.design/lucide/hard-drive.svg?color=%23F59E0B" width="18" align="center" /> **[Official Firmware](Firmware)** | Full Stock Firmware packages for flashing and system restore. |
-| <img src="https://api.iconify.design/lucide/zap.svg?color=%23F59E0B" width="18" align="center" /> **[Boot & Recovery](Boot-&-Recovery)** | Extracted `boot.img` and `vendor_boot.img` files for root and recovery. |
+| <img src="https://api.iconify.design/lucide/package.svg?color=%23F59E0B" width="18" align="absmiddle" /> **[OTA Packages](OTA-Packages)** | Official Over-The-Air update zip packages for Android 13, 14, and 15. |
+| <img src="https://api.iconify.design/lucide/hard-drive.svg?color=%23F59E0B" width="18" align="absmiddle" /> **[Official Firmware](Firmware)** | Full Stock Firmware packages for flashing and system restore. |
+| <img src="https://api.iconify.design/lucide/zap.svg?color=%23F59E0B" width="18" align="absmiddle" /> **[Boot & Recovery](Boot-&-Recovery)** | Extracted `boot.img` and `vendor_boot.img` files for root and recovery. |
 
 ---
 
-## <img src="https://api.iconify.design/lucide/message-square.svg?color=%23F59E0B" width="22" align="center" /> Community & Support
+## <img src="https://api.iconify.design/lucide/message-square.svg?color=%23F59E0B" width="22" align="absmiddle" /> Community & Support
 
-- <img src="https://api.iconify.design/lucide/message-circle.svg?color=%23F59E0B" width="18" align="center" /> **[Telegram Community (Brazil)](https://t.me/RealmeNote50Brazil)**
-- <img src="https://api.iconify.design/lucide/message-circle.svg?color=%23F59E0B" width="18" align="center" /> **[4PDA Discussion Thread (Russia)](https://4pda.to/forum/index.php?act=findpost&pid=128164099)**
-- <img src="https://api.iconify.design/lucide/book-open.svg?color=%23F59E0B" width="18" align="center" /> **[Advanced Guide (Portuguese)](https://github.com/VegaBobo/misc-android-tools/blob/main/note50-guia/Guia.md)**
+- <img src="https://api.iconify.design/lucide/message-circle.svg?color=%23F59E0B" width="18" align="absmiddle" /> **[Telegram Community (Brazil)](https://t.me/RealmeNote50Brazil)**
+- <img src="https://api.iconify.design/lucide/message-circle.svg?color=%23F59E0B" width="18" align="absmiddle" /> **[4PDA Discussion Thread (Russia)](https://4pda.to/forum/index.php?act=findpost&pid=128164099)**
+- <img src="https://api.iconify.design/lucide/book-open.svg?color=%23F59E0B" width="18" align="absmiddle" /> **[Advanced Guide (Portuguese)](https://github.com/VegaBobo/misc-android-tools/blob/main/note50-guia/Guia.md)**
 
 ---
 
