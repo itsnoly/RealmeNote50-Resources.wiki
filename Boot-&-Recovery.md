@@ -59,8 +59,9 @@
 </div>
 
 > [!NOTE]
-> `Export` = Global version (RMX3834)
-> <br>`GDPR` = European version (RMX3834EEA)
+> Make sure to download the correct regional build for your device model:
+> - **Export** = Global Variant (`RMX3834`)
+> - **GDPR** = European Variant (`RMX3834EEA`)
 
 <div align="center">
 
@@ -400,6 +401,7 @@
          <tr align="center">
             <td>A.65</td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.65/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+            <td><s>Download</s></td>
          </tr>
          <tr align="center">
             <td>A.27</td>

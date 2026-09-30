@@ -2,7 +2,7 @@
 
    <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/refs/heads/main/assets/home.png" />
 
-   <h1>Realme Note 50 (RMX3834 / EEA) - Resource Center</h1>
+   <h1>Realme Note 50 (RMX3834/EEA) - Resource Center</h1>
 
    <p>Welcome to the official community repository for official OTA Packages, Stock Firmware, and Boot/Recovery images for the <b>Realme Note 50</b>.</p>
 

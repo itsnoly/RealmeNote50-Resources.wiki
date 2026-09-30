@@ -65,9 +65,9 @@
 <br>
 
 > [!NOTE]
-> Version:
-> <br>`Export` = Global (RMX3834)
-> <br>`GDPR` = European (RMX3834EEA)
+> Make sure to download the correct regional build for your device model:
+> - **Export** = Global Variant (`RMX3834`)
+> - **GDPR** = European Variant (`RMX3834EEA`)
 >
 > Link Status:
 > <br><img src="https://shieldcn.dev/badge/Download-2563EB.svg?size=xs&variant=outline" height="25" /> Working

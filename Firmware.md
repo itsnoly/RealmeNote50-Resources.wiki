@@ -56,8 +56,9 @@
 </div>
 
 > [!NOTE]
-> `Export` = Global version (RMX3834)
-> <br>`GDPR` = European version (RMX3834EEA)
+> Make sure to download the correct regional build for your device model:
+> - **Export** = Global Variant (`RMX3834`)
+> - **GDPR** = European Variant (`RMX3834EEA`)
 
 <div align="center">
 
