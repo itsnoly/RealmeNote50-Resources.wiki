@@ -4,7 +4,6 @@
 
    <h2>Official OTA Packages - Realme Note 50 (RMX3834/EEA)</h2>
 
-
    <p>
       <a href="Home"><img src="https://api.iconify.design/lucide/home.svg?color=%23F59E0B" width="18" align="absmiddle" /> <b>Home</b></a> &nbsp;•&nbsp;
       <a href="OTA-Packages"><img src="https://api.iconify.design/lucide/package.svg?color=%23F59E0B" width="18" align="absmiddle" /> <b>OTA Packages</b></a> &nbsp;•&nbsp;
@@ -13,18 +12,6 @@
    </p>
 
 </div>
-
-<img src="https://api.iconify.design/lucide/link.svg?color=%23F59E0B" width="22" align="absmiddle" /> Links
-- [Telegram Community](https://t.me/RealmeNote50Brazil) (Brazil)
-- [4PDA Discussion Thread](https://4pda.to/forum/index.php?act=findpost&pid=128164099) (Russia)
-- [Advanced Guide](https://github.com/VegaBobo/misc-android-tools/blob/main/note50-guia/Guia.md) (Portuguese)
-
-<img src="https://api.iconify.design/lucide/book-open.svg?color=%23F59E0B" width="22" align="absmiddle" /> Credits
-- [Realme OTA](https://github.com/R0rt1z2/realme-ota) - tool used.
-- [BBK Method](https://4pda.to/forum/index.php?showtopic=1032195&st=80#entry134471839) - bypass method for BBK server restrictions.
-
-<img src="https://api.iconify.design/lucide/heart.svg?color=%23F59E0B" width="22" align="absmiddle" /> Thanks
-- NTeditor.
 
 <div align="center">
 
@@ -420,7 +407,6 @@
                <img src="https://api.iconify.design/lucide/download.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Download
             </th>
          </tr>
-         </thead>
          <tr align="center">
             <td>C.96</td>
             <td nowrap>18 Nov 2025</td>
@@ -485,6 +471,7 @@
          <tr>
             <th colspan="5" name="export--android-13">
                <img src="https://cdn.simpleicons.org/android" width="24" align="absmiddle" />&nbsp;Android 13
+            </th>
          </tr>
          <tr>
             <th>

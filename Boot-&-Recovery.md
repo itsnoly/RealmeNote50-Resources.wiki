@@ -4,7 +4,6 @@
 
    <h2>Official Stock Boot & Recovery - Realme Note 50 (RMX3834/EEA)</h2>
 
-
    <p>
       <a href="Home"><img src="https://api.iconify.design/lucide/home.svg?color=%23F59E0B" width="18" align="absmiddle" /> <b>Home</b></a> &nbsp;•&nbsp;
       <a href="OTA-Packages"><img src="https://api.iconify.design/lucide/package.svg?color=%23F59E0B" width="18" align="absmiddle" /> <b>OTA Packages</b></a> &nbsp;•&nbsp;
@@ -13,17 +12,6 @@
    </p>
 
 </div>
-
-<img src="https://api.iconify.design/lucide/link.svg?color=%23F59E0B" width="22" align="absmiddle" /> Links
-- [Telegram Community](https://t.me/RealmeNote50Brazil) (Brazil)
-- [4PDA Discussion Thread](https://4pda.to/forum/index.php?act=findpost&pid=128164099) (Russia)
-- [Advanced Guide](https://github.com/VegaBobo/misc-android-tools/blob/main/note50-guia/Guia.md) (Portuguese)
-
-<img src="https://api.iconify.design/lucide/book-open.svg?color=%23F59E0B" width="22" align="absmiddle" /> Credit
-- [Payload Dumper](https://github.com/rcmiku/Payload-Dumper-Compose) - Tool used for extraction.
-
-<img src="https://api.iconify.design/lucide/heart.svg?color=%23F59E0B" width="22" align="absmiddle" /> Thanks
-- Munisipyo.
 
 <div align="center">
 
@@ -143,8 +131,7 @@
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/F.91/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr>
-            <th colspan="3" name="gdpr--android-15">
-            </th>
+            <th colspan="3" name="gdpr--android-15">&nbsp;</th>
          </tr>
          <tr>
             <th>
@@ -296,8 +283,7 @@
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-14/Export/C.62/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr>
-            <th colspan="3" name="gdpr--android-14">
-            </th>
+            <th colspan="3" name="gdpr--android-14">&nbsp;</th>
          </tr>
          <tr>
             <th>
@@ -409,7 +395,7 @@
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.27/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr>
-            <th colspan="3" name="gdpr--android-13">
+            <th colspan="3" name="gdpr--android-13">&nbsp;</th>
          </tr>
          <tr>
             <th>
