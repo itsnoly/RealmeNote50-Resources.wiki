@@ -145,6 +145,11 @@
             </th>
          </tr>
          <tr align="center">
+            <td>H.08</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/GDPR/H.08/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/GDPR/H.08/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+         </tr>
+         <tr align="center">
             <td>H.07</td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/GDPR/H.07/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/GDPR/H.07/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
@@ -282,6 +287,11 @@
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-14/Export/C.62/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-14/Export/C.62/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
+         <tr align="center">
+            <td>C.13</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-14/Export/C.13/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-14/Export/C.13/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+         </tr>
          <tr>
             <th colspan="3" name="gdpr--android-14">&nbsp;</th>
          </tr>
@@ -365,6 +375,11 @@
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.89/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
+            <td>A.85</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.85/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.85/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+         </tr>
+         <tr align="center">
             <td>A.83</td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.83/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.83/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
@@ -373,6 +388,11 @@
             <td>A.78</td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.78/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.78/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+         </tr>
+         <tr align="center">
+            <td>A.77</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.77/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.77/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <td>A.72</td>
@@ -385,14 +405,84 @@
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.68/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
+            <td>A.67</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.67/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.67/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+         </tr>
+         <tr align="center">
             <td>A.65</td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.65/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
-            <td><s>Download</s></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.65/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+         </tr>
+         <tr align="center">
+            <td>A.61</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.61/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.61/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+         </tr>
+         <tr align="center">
+            <td>A.55</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.55/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.55/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+         </tr>
+         <tr align="center">
+            <td>A.53</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.53/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.53/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+         </tr>
+         <tr align="center">
+            <td>A.51</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.51/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.51/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+         </tr>
+         <tr align="center">
+            <td>A.49</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.49/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.49/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+         </tr>
+         <tr align="center">
+            <td>A.45</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.45/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.45/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+         </tr>
+         <tr align="center">
+            <td>A.39</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.39/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.39/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+         </tr>
+         <tr align="center">
+            <td>A.33</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.33/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.33/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
             <td>A.27</td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.27/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.27/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+         </tr>
+         <tr align="center">
+            <td>A.23</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.23/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.23/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+         </tr>
+         <tr align="center">
+            <td>A.17</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.17/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.17/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+         </tr>
+         <tr align="center">
+            <td>A.15</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.15/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.15/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+         </tr>
+         <tr align="center">
+            <td>A.13</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.13/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.13/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+         </tr>
+         <tr align="center">
+            <td>A.11</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.11/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/Export/A.11/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr>
             <th colspan="3" name="gdpr--android-13">&nbsp;</th>
@@ -418,7 +508,41 @@
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/GDPR/A.73/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/GDPR/A.73/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
+         <tr align="center">
+            <td>A.66</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/GDPR/A.66/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/GDPR/A.66/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+         </tr>
+         <tr align="center">
+            <td>A.54</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/GDPR/A.54/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/GDPR/A.54/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+         </tr>
+         <tr align="center">
+            <td>A.52</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/GDPR/A.52/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/GDPR/A.52/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+         </tr>
+         <tr align="center">
+            <td>A.50</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/GDPR/A.50/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/GDPR/A.50/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+         </tr>
+         <tr align="center">
+            <td>A.20</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/GDPR/A.20/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/GDPR/A.20/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+         </tr>
+         <tr align="center">
+            <td>A.18</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/GDPR/A.18/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/GDPR/A.18/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+         </tr>
+         <tr align="center">
+            <td>A.12</td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/GDPR/A.12/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-13/GDPR/A.12/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+         </tr>
       </tbody>
    </table>
-
 </div>
