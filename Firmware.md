@@ -1,6 +1,6 @@
 <div align="center">
 
-   <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/refs/heads/main/assets/firmware.png" />
+   <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/refs/heads/main/assets/firmware.svg" />
 
    <h2>Official Stock Firmware - Realme Note 50 (RMX3834/EEA)</h2>
 
