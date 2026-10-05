@@ -96,6 +96,11 @@
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/H.01/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
          </tr>
          <tr align="center">
+            <td>H.01<br><small>(incl. EEA)</small></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/H.01%20(incl.%20EEA)/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+            <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/H.01%20(incl.%20EEA)/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+         </tr>
+         <tr align="center">
             <td>F.99</td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/F.99/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/F.99/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>

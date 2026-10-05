@@ -82,7 +82,7 @@
       </thead>
       <tbody>
          <tr align="center">
-            <td>H.01 (incl. EEA)</td>
+            <td>H.01<br><small>(incl. EEA)</small></td>
             <td nowrap>15 Mar 2026</td>
             <td nowrap>01 Mar 2026</td>
             <td nowrap>7 GB</td>
