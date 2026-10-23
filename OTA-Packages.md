@@ -62,7 +62,7 @@
 >
 > BBK may remove or block links at any time.
 >
-> Last URL check: 27 Sep 2026
+> Last URL check: 23 Oct 2026
 
 <div align="center">
 
@@ -94,6 +94,13 @@
          </tr>
       </thead>
       <tbody>
+         <tr align="center">
+            <td>H.08</td>
+            <td nowrap>14 Sep 2026</td>
+            <td nowrap>01 Sep 2026</td>
+            <td nowrap>5 GB</td>
+            <td><a href="https://gauss-opexcostmanual-sg.allawnofs.com/remove-33faf5f56a1e5f2d49ce61244a013a87/ota/26/09/15/55d72212-2b63-47b6-b8d5-95abac5a1e6b.zip" target="_blank" rel="noopener noreferrer"><img src="https://shieldcn.dev/badge/Download-2563EB.svg?size=xs&variant=outline" /></a></td>
+         </tr>
          <tr align="center">
             <td>H.07</td>
             <td nowrap>17 Jul 2026</td>
