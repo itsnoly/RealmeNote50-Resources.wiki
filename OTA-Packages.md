@@ -218,6 +218,7 @@
             <td nowrap>01 Jul 2026</td>
             <td nowrap>4 GB</td>
             <td><a href="https://gauss-opexcostmanual-sg.allawnofs.com/remove-a17f39af9c52da4483dadbcc22e1e073/ota/26/07/10/4b10a5a5-ef38-43aa-beba-42d961e50a51.zip" target="_blank" rel="noopener noreferrer"><img src="https://shieldcn.dev/badge/Download-2563EB.svg?size=xs&variant=outline" /></a></td>
+         </tr>
          <tr align="center">
             <td>H.05</td>
             <td nowrap>04 May 2026</td>
