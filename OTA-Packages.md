@@ -199,6 +199,13 @@
             </th>
          </tr>
          <tr align="center">
+            <td>H.10</td>
+            <td nowrap>13 Nov 2026</td>
+            <td nowrap>01 Nov 2026</td>
+            <td nowrap>4 GB</td>
+            <td><a href="https://gauss-opexcostmanual-sg.allawnofs.com/remove-b7188f2cc41b7c92bb45977ef34b1770/ota/26/11/16/fb175360-4d30-475a-b480-5c7f742d898a.zip" target="_blank" rel="noopener noreferrer"><img src="https://shieldcn.dev/badge/Download-2563EB.svg?size=xs&variant=outline" /></a></td>
+         </tr>
+         <tr align="center">
             <td>H.08</td>
             <td nowrap>14 Sep 2026</td>
             <td nowrap>01 Sep 2026</td>
