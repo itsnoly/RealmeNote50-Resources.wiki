@@ -76,6 +76,11 @@
       </thead>
       <tbody>
          <tr align="center">
+<td>H.10</td>
+<td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/H.10/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+<td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/H.10/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+</tr>
+<tr align="center">
             <td>H.08</td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/H.08/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/Export/H.08/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
@@ -155,6 +160,11 @@
             </th>
          </tr>
          <tr align="center">
+<td>H.10</td>
+<td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/GDPR/H.10/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+<td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/GDPR/H.10/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
+</tr>
+<tr align="center">
             <td>H.08</td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/GDPR/H.08/boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
             <td><a href="https://github.com/itsnoly/RealmeNote50-Resources/raw/refs/heads/main/boot-recovery/Android-15/GDPR/H.08/vendor_boot.zip" target="_blank" rel="noopener noreferrer">Download</a></td>
