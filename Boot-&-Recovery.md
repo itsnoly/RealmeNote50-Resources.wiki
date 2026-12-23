@@ -1,14 +1,14 @@
 <div align="center">
 
-   <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/refs/heads/main/assets/boot-recovery.svg" />
+   <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/wiki/boot-recovery.svg" />
 
    <h2>Official Stock Boot & Recovery - Realme Note 50 (RMX3834/EEA)</h2>
 
    <p>
-      <a href="Home"><img src="https://api.iconify.design/lucide/home.svg?color=%23F59E0B" width="18" align="absmiddle" /> <b>Home</b></a> &nbsp;•&nbsp;
-      <a href="OTA-Packages"><img src="https://api.iconify.design/lucide/package.svg?color=%23F59E0B" width="18" align="absmiddle" /> <b>OTA Packages</b></a> &nbsp;•&nbsp;
-      <a href="Firmware"><img src="https://api.iconify.design/lucide/hard-drive.svg?color=%23F59E0B" width="18" align="absmiddle" /> <b>Firmware</b></a> &nbsp;•&nbsp;
-      <a href="Boot-&-Recovery"><img src="https://api.iconify.design/lucide/zap.svg?color=%23F59E0B" width="18" align="absmiddle" /> <b>Boot & Recovery</b></a>
+      <a href="Home"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/F59E0B/house.svg" width="20" align="absmiddle" /> <b>Home</b></a> &nbsp;•&nbsp;
+      <a href="OTA-Packages"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/download-simple.svg" width="20" align="absmiddle" /> <b>OTA Packages</b></a> &nbsp;•&nbsp;
+      <a href="Firmware"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/D4A017/hard-drives.svg" width="20" align="absmiddle" /> <b>Firmware</b></a> &nbsp;•&nbsp;
+      <a href="Boot-&-Recovery"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FDE047/power.svg" width="20" align="absmiddle" /> <b>Boot & Recovery</b></a>
    </p>
 
 </div>
@@ -21,10 +21,10 @@
       <thead>
          <tr>
             <th>
-               <img src="https://api.iconify.design/lucide/globe.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Export
+               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FDE047/globe.svg" width="20" align="absmiddle" />&nbsp;Export
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/shield-check.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;GDPR
+               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FDE047/shield-check.svg" width="20" align="absmiddle" />&nbsp;GDPR
             </th>
          </tr>
       </thead>
@@ -59,18 +59,18 @@
       <thead>
          <tr>
             <th colspan="3" name="export--android-15">
-               <img src="https://cdn.simpleicons.org/android" width="24" align="absmiddle" />&nbsp;Android 15
+               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FDE047/android-logo.svg" width="24" align="absmiddle" />&nbsp;Android 15
             </th>
          </tr>
          <tr>
             <th>
-               <img src="https://api.iconify.design/lucide/globe.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Export
+               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FDE047/globe.svg" width="20" align="absmiddle" />&nbsp;Export
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Boot
+               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FDE047/file-zip.svg" width="20" align="absmiddle" />&nbsp;Boot
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Recovery
+               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FDE047/file-zip.svg" width="20" align="absmiddle" />&nbsp;Recovery
             </th>
          </tr>
       </thead>
@@ -150,13 +150,13 @@
          </tr>
          <tr>
             <th>
-               <img src="https://api.iconify.design/lucide/shield-check.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;GDPR
+               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FDE047/shield-check.svg" width="20" align="absmiddle" />&nbsp;GDPR
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Boot
+               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FDE047/file-zip.svg" width="20" align="absmiddle" />&nbsp;Boot
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Recovery
+               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FDE047/file-zip.svg" width="20" align="absmiddle" />&nbsp;Recovery
             </th>
          </tr>
          <tr align="center">
@@ -231,18 +231,18 @@
       <thead>
          <tr>
             <th colspan="3" name="export--android-14">
-               <img src="https://cdn.simpleicons.org/android" width="24" align="absmiddle" />&nbsp;Android 14
+               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FDE047/android-logo.svg" width="24" align="absmiddle" />&nbsp;Android 14
             </th>
          </tr>
          <tr>
             <th>
-               <img src="https://api.iconify.design/lucide/globe.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Export
+               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FDE047/globe.svg" width="20" align="absmiddle" />&nbsp;Export
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Boot
+               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FDE047/file-zip.svg" width="20" align="absmiddle" />&nbsp;Boot
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Recovery
+               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FDE047/file-zip.svg" width="20" align="absmiddle" />&nbsp;Recovery
             </th>
          </tr>
       </thead>
@@ -317,13 +317,13 @@
          </tr>
          <tr>
             <th>
-               <img src="https://api.iconify.design/lucide/shield-check.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;GDPR
+               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FDE047/shield-check.svg" width="20" align="absmiddle" />&nbsp;GDPR
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Boot
+               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FDE047/file-zip.svg" width="20" align="absmiddle" />&nbsp;Boot
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Recovery
+               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FDE047/file-zip.svg" width="20" align="absmiddle" />&nbsp;Recovery
             </th>
          </tr>
          <tr align="center">
@@ -373,18 +373,18 @@
       <thead>
          <tr>
             <th colspan="3" name="export--android-13">
-               <img src="https://cdn.simpleicons.org/android" width="24" align="absmiddle" />&nbsp;Android 13
+               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FDE047/android-logo.svg" width="24" align="absmiddle" />&nbsp;Android 13
             </th>
          </tr>
          <tr>
             <th>
-               <img src="https://api.iconify.design/lucide/globe.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Export
+               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FDE047/globe.svg" width="20" align="absmiddle" />&nbsp;Export
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Boot
+               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FDE047/file-zip.svg" width="20" align="absmiddle" />&nbsp;Boot
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Recovery
+               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FDE047/file-zip.svg" width="20" align="absmiddle" />&nbsp;Recovery
             </th>
          </tr>
       </thead>
@@ -509,13 +509,13 @@
          </tr>
          <tr>
             <th>
-               <img src="https://api.iconify.design/lucide/shield-check.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;GDPR
+               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FDE047/shield-check.svg" width="20" align="absmiddle" />&nbsp;GDPR
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Boot
+               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FDE047/file-zip.svg" width="20" align="absmiddle" />&nbsp;Boot
             </th>
             <th>
-               <img src="https://api.iconify.design/lucide/file-archive.svg?color=%23F59E0B" width="18" align="absmiddle" />&nbsp;Recovery
+               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FDE047/file-zip.svg" width="20" align="absmiddle" />&nbsp;Recovery
             </th>
          </tr>
          <tr align="center">
