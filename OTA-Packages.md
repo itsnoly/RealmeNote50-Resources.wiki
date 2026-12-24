@@ -1,14 +1,14 @@
 <div align="center">
 
-   <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/wiki/ota-packages.svg" />
+   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/wiki-dark/ota-packages.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/wiki-light/ota-packages.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/wiki-light/ota-packages.svg" /></picture>
 
    <h2>Official OTA Packages - Realme Note 50 (RMX3834/EEA)</h2>
 
    <p>
-      <a href="Home"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/F59E0B/house.svg" width="20" align="absmiddle" /> <b>Home</b></a> &nbsp;•&nbsp;
-      <a href="OTA-Packages"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/download-simple.svg" width="20" align="absmiddle" /> <b>OTA Packages</b></a> &nbsp;•&nbsp;
-      <a href="Firmware"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/D4A017/hard-drives.svg" width="20" align="absmiddle" /> <b>Firmware</b></a> &nbsp;•&nbsp;
-      <a href="Boot-&-Recovery"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FDE047/power.svg" width="20" align="absmiddle" /> <b>Boot & Recovery</b></a>
+      <a href="Home"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/F59E0B/house.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/F59E0B/house.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/F59E0B/house.svg" width="20" align="absmiddle" /></picture> <b>Home</b></a> &nbsp;•&nbsp;
+      <a href="OTA-Packages"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/download-simple.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/download-simple.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/download-simple.svg" width="20" align="absmiddle" /></picture> <b>OTA Packages</b></a> &nbsp;•&nbsp;
+      <a href="Firmware"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/D4A017/hard-drives.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/D4A017/hard-drives.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/D4A017/hard-drives.svg" width="20" align="absmiddle" /></picture> <b>Firmware</b></a> &nbsp;•&nbsp;
+      <a href="Boot-&-Recovery"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FDE047/power.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FDE047/power.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FDE047/power.svg" width="20" align="absmiddle" /></picture> <b>Boot & Recovery</b></a>
    </p>
 
 </div>
@@ -21,10 +21,10 @@
       <thead>
          <tr>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/globe.svg" width="20" align="absmiddle" />&nbsp;Export
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/globe.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/globe.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/globe.svg" width="20" align="absmiddle" /></picture>&nbsp;Export
             </th>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/shield-check.svg" width="20" align="absmiddle" />&nbsp;GDPR
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/shield-check.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/shield-check.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/shield-check.svg" width="20" align="absmiddle" /></picture>&nbsp;GDPR
             </th>
          </tr>
       </thead>
@@ -81,24 +81,24 @@
       <thead>
          <tr>
             <th colspan="5" name="export--android-15">
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/android-logo.svg" width="24" align="absmiddle" />&nbsp;Android 15
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/android-logo.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/android-logo.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/android-logo.svg" width="24" align="absmiddle" /></picture>&nbsp;Android 15
             </th>
          </tr>
          <tr>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/globe.svg" width="20" align="absmiddle" />&nbsp;Export
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/globe.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/globe.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/globe.svg" width="20" align="absmiddle" /></picture>&nbsp;Export
             </th>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/calendar-blank.svg" width="20" align="absmiddle" />&nbsp;Date
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/calendar-blank.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/calendar-blank.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/calendar-blank.svg" width="20" align="absmiddle" /></picture>&nbsp;Date
             </th>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/shield.svg" width="20" align="absmiddle" />&nbsp;Security
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/shield.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/shield.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/shield.svg" width="20" align="absmiddle" /></picture>&nbsp;Security
             </th>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/file-zip.svg" width="20" align="absmiddle" />&nbsp;Size
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/file-zip.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/file-zip.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/file-zip.svg" width="20" align="absmiddle" /></picture>&nbsp;Size
             </th>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/download-simple.svg" width="20" align="absmiddle" />&nbsp;Download
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/download-simple.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/download-simple.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/download-simple.svg" width="20" align="absmiddle" /></picture>&nbsp;Download
             </th>
          </tr>
       </thead>
@@ -199,19 +199,19 @@
          </tr>
          <tr>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/shield-check.svg" width="20" align="absmiddle" />&nbsp;GDPR
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/shield-check.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/shield-check.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/shield-check.svg" width="20" align="absmiddle" /></picture>&nbsp;GDPR
             </th>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/calendar-blank.svg" width="20" align="absmiddle" />&nbsp;Date
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/calendar-blank.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/calendar-blank.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/calendar-blank.svg" width="20" align="absmiddle" /></picture>&nbsp;Date
             </th>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/shield.svg" width="20" align="absmiddle" />&nbsp;Security
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/shield.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/shield.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/shield.svg" width="20" align="absmiddle" /></picture>&nbsp;Security
             </th>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/file-zip.svg" width="20" align="absmiddle" />&nbsp;Size
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/file-zip.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/file-zip.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/file-zip.svg" width="20" align="absmiddle" /></picture>&nbsp;Size
             </th>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/download-simple.svg" width="20" align="absmiddle" />&nbsp;Download
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/download-simple.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/download-simple.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/download-simple.svg" width="20" align="absmiddle" /></picture>&nbsp;Download
             </th>
          </tr>
          <tr align="center">
@@ -312,24 +312,24 @@
       <thead>
          <tr>
             <th colspan="5" name="export--android-14">
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/android-logo.svg" width="24" align="absmiddle" />&nbsp;Android 14
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/android-logo.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/android-logo.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/android-logo.svg" width="24" align="absmiddle" /></picture>&nbsp;Android 14
             </th>
          </tr>
          <tr>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/globe.svg" width="20" align="absmiddle" />&nbsp;Export
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/globe.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/globe.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/globe.svg" width="20" align="absmiddle" /></picture>&nbsp;Export
             </th>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/calendar-blank.svg" width="20" align="absmiddle" />&nbsp;Date
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/calendar-blank.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/calendar-blank.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/calendar-blank.svg" width="20" align="absmiddle" /></picture>&nbsp;Date
             </th>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/shield.svg" width="20" align="absmiddle" />&nbsp;Security
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/shield.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/shield.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/shield.svg" width="20" align="absmiddle" /></picture>&nbsp;Security
             </th>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/file-zip.svg" width="20" align="absmiddle" />&nbsp;Size
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/file-zip.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/file-zip.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/file-zip.svg" width="20" align="absmiddle" /></picture>&nbsp;Size
             </th>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/download-simple.svg" width="20" align="absmiddle" />&nbsp;Download
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/download-simple.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/download-simple.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/download-simple.svg" width="20" align="absmiddle" /></picture>&nbsp;Download
             </th>
          </tr>
       </thead>
@@ -423,19 +423,19 @@
          </tr>
          <tr>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/shield-check.svg" width="20" align="absmiddle" />&nbsp;GDPR
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/shield-check.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/shield-check.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/shield-check.svg" width="20" align="absmiddle" /></picture>&nbsp;GDPR
             </th>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/calendar-blank.svg" width="20" align="absmiddle" />&nbsp;Date
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/calendar-blank.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/calendar-blank.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/calendar-blank.svg" width="20" align="absmiddle" /></picture>&nbsp;Date
             </th>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/shield.svg" width="20" align="absmiddle" />&nbsp;Security
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/shield.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/shield.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/shield.svg" width="20" align="absmiddle" /></picture>&nbsp;Security
             </th>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/file-zip.svg" width="20" align="absmiddle" />&nbsp;Size
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/file-zip.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/file-zip.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/file-zip.svg" width="20" align="absmiddle" /></picture>&nbsp;Size
             </th>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/download-simple.svg" width="20" align="absmiddle" />&nbsp;Download
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/download-simple.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/download-simple.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/download-simple.svg" width="20" align="absmiddle" /></picture>&nbsp;Download
             </th>
          </tr>
          <tr align="center">
@@ -501,24 +501,24 @@
       <thead>
          <tr>
             <th colspan="5" name="export--android-13">
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/android-logo.svg" width="24" align="absmiddle" />&nbsp;Android 13
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/android-logo.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/android-logo.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/android-logo.svg" width="24" align="absmiddle" /></picture>&nbsp;Android 13
             </th>
          </tr>
          <tr>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/globe.svg" width="20" align="absmiddle" />&nbsp;Export
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/globe.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/globe.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/globe.svg" width="20" align="absmiddle" /></picture>&nbsp;Export
             </th>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/calendar-blank.svg" width="20" align="absmiddle" />&nbsp;Date
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/calendar-blank.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/calendar-blank.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/calendar-blank.svg" width="20" align="absmiddle" /></picture>&nbsp;Date
             </th>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/shield.svg" width="20" align="absmiddle" />&nbsp;Security
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/shield.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/shield.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/shield.svg" width="20" align="absmiddle" /></picture>&nbsp;Security
             </th>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/file-zip.svg" width="20" align="absmiddle" />&nbsp;Size
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/file-zip.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/file-zip.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/file-zip.svg" width="20" align="absmiddle" /></picture>&nbsp;Size
             </th>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/download-simple.svg" width="20" align="absmiddle" />&nbsp;Download
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/download-simple.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/download-simple.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/download-simple.svg" width="20" align="absmiddle" /></picture>&nbsp;Download
             </th>
          </tr>
       </thead>
@@ -563,19 +563,19 @@
          </tr>
          <tr>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/shield-check.svg" width="20" align="absmiddle" />&nbsp;GDPR
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/shield-check.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/shield-check.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/shield-check.svg" width="20" align="absmiddle" /></picture>&nbsp;GDPR
             </th>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/calendar-blank.svg" width="20" align="absmiddle" />&nbsp;Date
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/calendar-blank.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/calendar-blank.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/calendar-blank.svg" width="20" align="absmiddle" /></picture>&nbsp;Date
             </th>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/shield.svg" width="20" align="absmiddle" />&nbsp;Security
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/shield.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/shield.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/shield.svg" width="20" align="absmiddle" /></picture>&nbsp;Security
             </th>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/file-zip.svg" width="20" align="absmiddle" />&nbsp;Size
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/file-zip.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/file-zip.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/file-zip.svg" width="20" align="absmiddle" /></picture>&nbsp;Size
             </th>
             <th>
-               <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/download-simple.svg" width="20" align="absmiddle" />&nbsp;Download
+               <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/download-simple.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/download-simple.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/download-simple.svg" width="20" align="absmiddle" /></picture>&nbsp;Download
             </th>
          </tr>
          <tr align="center">

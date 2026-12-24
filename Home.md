@@ -1,20 +1,16 @@
 <div align="center">
 
-   <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/wiki/home.svg" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/wiki-dark/home.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/wiki-light/home.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/wiki-light/home.svg" /></picture>
 
-   <h2>Realme Note 50 (RMX3834/EEA)</h2>
-
-   <p>OTA packages, stock firmware and boot/recovery images.</p>
+<h2>Realme Note 50 (RMX3834/EEA)</h2>
 
 </div>
 
-- <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/download-simple.svg" width="20" align="absmiddle" /> **[OTA Packages](OTA-Packages)**: Android 13, 14 and 15
-- <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/D4A017/hard-drives.svg" width="20" align="absmiddle" /> **[Firmware](Firmware)**: stock firmware for flashing and restore
-- <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FDE047/power.svg" width="20" align="absmiddle" /> **[Boot & Recovery](Boot-&-Recovery)**: boot.img and vendor_boot.img
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FFC916/download-simple.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/download-simple.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FFC916/download-simple.svg" width="20" align="absmiddle" /></picture> **[OTA Packages](OTA-Packages)**: Android 13, 14 and 15
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/D4A017/hard-drives.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/D4A017/hard-drives.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/D4A017/hard-drives.svg" width="20" align="absmiddle" /></picture> **[Firmware](Firmware)**: stock firmware for flashing and restore
+- <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FDE047/power.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FDE047/power.svg"><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg-light/FDE047/power.svg" width="20" align="absmiddle" /></picture> **[Boot & Recovery](Boot-&-Recovery)**: boot.img and vendor_boot.img
 
-## Community
-
-[Telegram](https://t.me/RealmeNote50Brazil) · [4PDA](https://4pda.to/forum/index.php?act=findpost&pid=128164099) · [Advanced Guide](https://github.com/VegaBobo/misc-android-tools/blob/main/note50-guia/Guia.md)
+**Community:** [Telegram](https://t.me/RealmeNote50Brazil) · [4PDA](https://4pda.to/forum/index.php?act=findpost&pid=128164099) · [Advanced Guide](https://github.com/VegaBobo/misc-android-tools/blob/main/note50-guia/Guia.md)
 
 ## Credits
 
