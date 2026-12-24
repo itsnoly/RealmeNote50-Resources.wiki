@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/wiki/home.svg" />
+   <img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/wiki/home.svg" />
 
-<h2>Realme Note 50 (RMX3834/EEA)</h2>
+   <h2>Realme Note 50 (RMX3834/EEA)</h2>
 
-<p>OTA packages, stock firmware and boot/recovery images.</p>
+   <p>OTA packages, stock firmware and boot/recovery images.</p>
 
 </div>
 

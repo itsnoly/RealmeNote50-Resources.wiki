@@ -51,10 +51,17 @@
 </div>
 <br>
 
+<table>
+   <tr>
+      <td colspan="2" align="center"><b>Choose your region</b></td>
+   </tr>
+   <tr>
+      <td align="center"><b>Export</b><br>Global variant (<code>RMX3834</code>)</td>
+      <td align="center"><b>GDPR</b><br>European variant (<code>RMX3834EEA</code>)</td>
+   </tr>
+</table>
+
 > [!NOTE]
-> Make sure to download the correct regional build for your device model:
-> - **Export** = Global Variant (`RMX3834`)
-> - **GDPR** = European Variant (`RMX3834EEA`)
 >
 > Link Status:
 > <br><img src="https://shieldcn.dev/badge/Download-2563EB.svg?size=xs&variant=outline" height="25" /> Working
