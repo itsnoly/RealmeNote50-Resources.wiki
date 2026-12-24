@@ -51,6 +51,7 @@
 </div>
 <br>
 
+<div align="center">
 <table>
    <tr>
       <td colspan="2" align="center"><b>Choose your region</b></td>
@@ -60,6 +61,7 @@
       <td align="center"><b>GDPR</b><br>European variant (<code>RMX3834EEA</code>)</td>
    </tr>
 </table>
+</div>
 
 > [!NOTE]
 >

@@ -45,6 +45,7 @@
 </div>
 
 
+<div align="center">
 <table>
    <tr>
       <td colspan="2" align="center"><b>Choose your region</b></td>
@@ -54,6 +55,7 @@
       <td align="center"><b>GDPR</b><br>European variant (<code>RMX3834EEA</code>)</td>
    </tr>
 </table>
+</div>
 
 <div align="center">
    <h2><img src="https://raw.githubusercontent.com/itsnoly/RealmeNote50-Resources/main/assets/icones/svg/FDE047/android-logo.svg" width="24" align="absmiddle" />&nbsp;Android 15</h2>
